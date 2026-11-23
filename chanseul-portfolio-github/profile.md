@@ -20,7 +20,7 @@
 
 ## Strengths
 - **Organize information**: Library science taught me classification, metadata and records management. I make information easy to find and use, whatever the field.
-- **Communicate in two languages**: OPIc AL, a year working in English in Calgary, and 15+ students taught over time. I explain clearly to anyone, in Korean or English.
+- **Communicate in two languages**: OPIc AL. A year serving guests and working with a multinational team in English in Calgary, 1:1 English tutoring since 2024 (15+ students, six 5.0 reviews), leading adult free-talking sessions, English CVs and cover letters, field surveys with foreign tourists, and English-subtitled videos.
 - **Use AI as a work tool**: I built my own email summarizer, news briefing and this site with AI, and I teach AI literacy as a Student AI Leader.
 - **Speed & drive**: When something needs doing, I shape the idea fast and push it forward right away. If I hit a problem, I find the cause first and try a small fix immediately: a slow Notion portfolio became this site, and missed emails became an AI email summarizer.
 
@@ -31,8 +31,12 @@
 - **Why**: I had taught myself AI automation (a daily news briefing, auto-summarized email) and built websites with AI. I applied to share that with people around me instead of keeping it to myself.
 - **Problem**: Students and staff entering hackathons had no place to ask how to actually use AI for their work.
 - **Owned**: Appointed Student AI Leader (AI:NU) at the INU AI/SW Education Center on Sep 11, 2026, under Prof. Lee Hyun-gyu. I manage the campus AI board, run a helpdesk for hackathon teams, and submit an activity report every round.
-- **Handled**: Round 1 (Sep 14–Oct 11): planned and built the Hapcheon travel platform with AI:NU and reported how I did it. Round 2 (Oct 12–Nov 11): launched as the AI student leader for a Social Welfare students' mentoring group (Nov 10) and applied AI:NU to my research on Mongolia's 11-11 citizen-complaint data.
-- **Learned**: Explanations land best when people can see a finished example they could copy, not just a list of tools.
+- **Handled**: Took on Hackathon Topic 2 (a group-buying and delivery dashboard for daily necessities and medicine on islands) and wrote a report with a competitive feature spec and DB design for my advisor. When the challenge asked for it, I built a new problem-solving deck focused on what I used differently from the problem statement and which features and DB tables I added, and presented it. I also launched as the AI student leader for a Social Welfare students' mentoring group (Nov 10).
+- **Fixed**: Right before the presentation, the organizers switched from a full demo to a report-based problem-solving talk, so I quickly reworked the script and slides and kept the session running without confusion.
+- **Saved / prevented**: Because I had structured the talk to follow the report's order, I could clearly separate what I reused, what I used differently and what I added, all within a 5-minute slot.
+- **Grew / results**: Preparing the spec report, I found and verified public data APIs (such as KOMSA) myself and designed everything from features to DB tables, which broadened my role.
+- **Conflict & how I handled it**: At first it was unclear what to explain and what to leave out, so I had to restructure the presentation several times.
+- **Learned**: In a presentation, showing the actual result ("here is what I used differently, here is what I added") explains far better than listing features.
 - **How I'll use it next**: When a team adopts a new tool or automates repetitive work, I'll make short examples and guides so colleagues can follow right away.
 - Keywords: AI literacy, Helpdesk, Program ops
 
@@ -40,13 +44,13 @@
 *Showed 16 kids, hands-on, that AI can be wrong*
 - **Why**: The school wanted students to learn AI's limits, not just how to use it. In my research I compare and check AI outputs, so I wanted to bring that to students at their level.
 - **Problem**: Children understand AI best by seeing it fail, but the 12-session plan had two sessions with the same goal (session 4 and 12, both image-prompt practice).
-- **Owned**: One of four mentors in a 3-day, 12-session camp for 16 fifth- and sixth-graders (4 groups) at Wonkwang Elementary; lead mentor for sessions 1–3 (day 1); wrote the operation report for the teacher. For Baekseok High School, research-support mentoring with an AI-tool guide.
-- **Handled**: Led day 1 and took part in the camp's data-bias demo ('biased data lab'), Teachable Machine rock-paper-scissors practice and AI-fake detection. For high schoolers, I wrote an activity plan of AI tools I actually use in research (Claude, three vision AIs, Antigravity).
+- **Owned**: One of four mentors in a 3-day, 12-session camp for 16 fifth- and sixth-graders (4 groups) at Wonkwang Elementary; lead mentor for sessions 1–3 (day 1); wrote the operation report for the teacher. For Baekseok High School, research-support mentoring with an AI-tool guide. At the pre-visit meeting with the other mentors assigned to the same school, I effectively took the group-lead role.
+- **Handled**: At the Aug 4 pre-visit meeting, I organized how we would run the classes and what we needed, wrote the minutes as a report, and sent the teacher one consolidated list of each mentor's supplies. Led day 1 and took part in the camp's data-bias demo ('biased data lab'), Teachable Machine rock-paper-scissors practice and AI-fake detection. For high schoolers, I wrote an activity plan of AI tools I actually use in research (Claude, three vision AIs, Antigravity).
 - **Fixed**: Double-checking the session plan, I found sessions 4 and 12 had the same goal and proposed replacing session 12 with a middle-school program, 'Real or AI-made fake?', with a new lead mentor.
 - **Saved / prevented**: Kept one of twelve sessions from being spent repeating the same lesson.
 - **Grew / results**: Finished all 12 sessions; the teacher called it 'a very good program' and parent satisfaction was high. The report was submitted to the school.
-- **Conflict & how I handled it**: Changing a session meant touching a teammate's part. Instead of only pointing out the overlap, I brought a ready replacement and who could lead it, so the team could decide quickly.
-- **Learned**: A final check is not extra work; it is what protects quality. And hard ideas reach people faster through experience than explanation.
+- **Conflict & how I handled it**: When the mentors first met, no one was steering and the meeting went in circles. Once I proposed a concrete plan and shared it as minutes, roles and supplies were settled quickly. Later, when I found that sessions 4 and 12 had the same goal, changing a teammate's session meant more than pointing out the problem, so I brought a replacement program and a new lead mentor along with it.
+- **Learned**: A final check is not extra work; it is what protects quality. And hard ideas reach people faster through experience than explanation. In a newly formed team, the person who first puts a concrete plan on paper is the one who gets the team moving.
 - **How I'll use it next**: In education, customer-facing and presentation work, I'll explain at the listener's level; in any project, I'll own the final check of schedules and structure.
 - Keywords: Mentoring, AI education
 
@@ -126,10 +130,10 @@
 - **Role**: Team lead of 7 · planning · front-end · budget · SNS
 - **Contribution**: 70%
 - **Problem**: Only about 40% of foreign tourists knew about Korean pop-up stores, versus about 80% awareness overall. Pop-ups are short-lived and promoted almost only in Korean, so foreigners miss them or can't find them.
-- **Approach**: Instead of guessing, we put the app in front of real tourists three times: Busan (Aug 7–10), Seongsu (Aug 21), Incheon Airport (Sep 5) and Busan Port (Sep 11–12). After each round we fixed what broke (map pins, booking flow, translations) and tested again. For reach, we paired domestic channels with Xiaohongshu influencers to reach Chinese-speaking travelers directly.
+- **Approach**: Instead of guessing, we put the app in front of real tourists three times: Busan (Aug 7–10), Seongsu (Aug 21), Incheon Airport (Sep 5) and Busan Port (Sep 11–12). After each round we fixed what broke (map pins, booking flow, translations) and tested again. For reach, we paired domestic channels with Xiaohongshu influencers to reach Chinese-speaking travelers directly. At our first hackathon (Jul 24) we took the idea to a plan and budget in a single day, then a professor asked the basic question: "Why do foreign tourists need pop-ups at all?" After reviewing the direction, we kept the core idea, added new ones and pitched it. I then revised the detailed plan and budget ten times until KF approved it.
 - **My part**: Led 7 people on schedule and roles, and built the React web app myself with an AI coding tool. Owned the budget sheet in Excel: when KF flagged items (e.g. the meal-cost cap), I reworked the plan several times and closed at 100.1% execution with every receipt filed. Ran Instagram @odigo_kf5 and taught teammates a Claude workflow for drafting posts, so we kept a steady stream of posts on a tight deadline. Briefed the Xiaohongshu influencers and wrote their performance reports.
 - **Result**: 205 real users validated, 13.3% save→visit conversion · Instagram 937 followers · Xiaohongshu 7,736 impressions, 2,090 views, 303 reactions · tourists met in the field still use it.
-- **Features**: Starts with country + language: 7 languages, real-time translation (DeepL); Pick interests (Beauty & Fashion, K-Pop, Lifestyle, Food, Characters) for tailored picks; Swipe to discover pop-ups, with a 'bookable' tag; 'Pop-ups near me' on Kakao Map with category filters and directions; Visit reviews with one-tap translation; Funnel tracked in GA4: country 75 → interests 68 → saved 45 → details 37 → visit check-in 6; Instagram field-log series: Seongsu, Incheon, Busan Station & Seomyeon–Jeonpo; 2 Xiaohongshu influencers: 92% female, 80% aged 18–34, 32% viewing from abroad (top post)
+- **Features**: Starts with country + language: 7 languages, real-time translation (DeepL); Pick interests (Beauty & Fashion, K-Pop, Lifestyle, Food, Characters) for tailored picks; Swipe to discover pop-ups, with a 'bookable' tag; 'Pop-ups near me' on Kakao Map with category filters and directions; Visit reviews with one-tap translation; Funnel tracked in GA4: country 75 → interests 68 → saved 45 → details 37 → visit check-in 6; Instagram field-log series: Seongsu, Incheon, Busan Station & Seomyeon–Jeonpo; 2 Xiaohongshu influencers: 92% female, 80% aged 18–34, 32% viewing from abroad (top post); Per-influencer performance reports: traffic sources (71.2% from video recommendations), audience (92% female, 80% aged 18–34, 32% abroad), watch metrics (65.1% cover CTR, 44.5% 5-second completion); recommended GA4/UTM tracking to measure app inflow
 - **Links**: [odigoguide.com](https://www.odigoguide.com) · [Instagram @odigo_kf5](https://www.instagram.com/odigo_kf5)
 
 ### Volunteering experience and continuance intention in Gyeongnam: sense of community belonging as mediator, urban–rural gap | 2026.07 – 2026.11
@@ -241,9 +245,9 @@
 - 2022.03 – 2027.02 · Incheon National University · Library & Information Science · inu
 - 2020.03 – 2022.01 · Maehwa High School
 
-- 2026.11.06 · Understanding International Development Cooperation 2026 · Session 01 · Incheon International Development Cooperation Center · INU Michuhol Campus · 2 hours · Global trends in development cooperation and how project-type ODA works. The key idea: an iceberg of visible symptoms and hidden root causes. A change designer starts from 'what is the problem, and why?', not 'what should we build?'. Session 02 (Nov 20) covers KOICA volunteering, safety and careers; a certificate is issued after both.
-- 2026.07 – 09 · KF Digital Public Diplomacy Academy · hackathon training · Korea Foundation · hours: add · Add what the training covered.
-- 2026.07 · AI mentor pre-training · 8 hours · organizer: add · Add what the training covered.
+- 2026.11.06 · Understanding International Development Cooperation · ODA projects from a KOICA practitioner · Incheon International Development Cooperation Center · INU Michuhol Campus · Nov 6, 2026 · 2 hours · I signed up to hear how a practitioner actually designs ODA projects and manages results, beyond textbook concepts. I took live notes, looked up unclear terms on the spot, and prepared questions where principle and reality might clash. · Program, project, business: within the partner country's larger development goal (program), KOICA takes on one piece with a fixed period, budget and target (project), and works with the private sector (business) so results last after aid ends. · Not "what should we build?" but "what is the problem, and why?": a new school won't raise attendance if the real causes are distance or farm work in harvest season. · PDM: inputs → activities → outputs → outcome → goal on one page, with indicators, means of verification and assumptions at each step to test the project's logic. · The reality: budget execution rates directly affect next year's budget and trust with the partner country. I learned that ODA is less about doing good and more about defining the problem precisely and designing and proving the logic of the solution, and that there is real tension between careful analysis and fast execution. In any planning work, I'll ask "what is the problem, and why?" before "what should we make?"
+- 2026.07.13 · KF Digital Public Diplomacy Academy · Content creation & AI tools workshop · Korea Foundation · Jul 13, 2026 · pre-hackathon training · The morning covered planning and making Instagram content; the afternoon covered market research with Gemini Deep Research, and building and publishing a web service front end with Antigravity. It moved fast with no basics, so I struggled at first, but watching a working web page appear from a few short prompts showed me what AI tools can do. I kept practicing the GitHub publishing I learned that day, went on to build the Hapcheon travel site and this portfolio site, and was selected as a Student AI Leader.
+- 2026.07.30 · University Student AI Mentor pre-training · Dongdaemun, Seoul · Jul 30, 2026 · online + in person · 9 am–6 pm · Training for university students who teach AI tools to K-12 students. In the upper-elementary team (10 people), each of us demoed one session, then discussed and presented how to improve the program. It showed me that in a large team with uneven engagement, someone has to set the structure early for the group to deliver in a short time.
 - 2026.03.28 · 1st Go WHO Workshop (Seoul) · Korea Health and Welfare Human Resources Development Institute · 6 hours · WHO hiring structure and entry routes such as JPO and internships, with a lunch session with current staff.
 
 ## Courses
@@ -354,7 +358,7 @@ I try new editing features first, then check the response in numbers.
 
 ## 강점
 - **정보를 정리합니다**: 문헌정보학에서 분류·메타데이터·기록관리를 배웠습니다. 어떤 분야든 정보를 찾기 쉽고 쓰기 좋게 정리합니다.
-- **두 언어로 소통합니다**: OPIc AL, 캐나다 1년 영어 근무, 누적 수강생 15명 이상. 누구에게든 한국어와 영어로 분명하게 전달합니다.
+- **두 언어로 소통합니다**: OPIc AL. 캐나다 캘거리에서 1년간 영어로 손님 응대·다국적 팀 근무, 2024년부터 1:1 영어회화 강사(누적 15명 이상, 후기 6건 5.0), 성인 영어 프리토킹 세션 진행, 영문 이력서·커버레터 작성, 외국인 관광객 대상 현장조사, 영어 자막 영상 제작까지 영어로 일해 왔습니다.
 - **AI를 업무 도구로 씁니다**: 메일 요약, 뉴스 브리핑, 이 사이트까지 AI로 직접 만들었고, 학생 AI 리더로 AI 리터러시를 가르칩니다.
 - **실행력 · 추진력**: 하고 싶고 해야 하는 일은 아이디어를 최대한 빨리 세우고 바로 추진합니다. 문제가 보이면 원인부터 짚고, 작게라도 해결책을 먼저 실행해 봅니다. 느린 노션 포트폴리오는 이 사이트가 됐고, 자꾸 놓치던 메일은 AI 메일 요약으로 해결했습니다.
 
@@ -365,8 +369,12 @@ I try new editing features first, then check the response in numbers.
 - **왜 했나**: 혼자 익힌 AI 자동화(매일 뉴스 브리핑, 메일 자동 요약)와 AI로 사이트를 만든 경험을 혼자만 쓰지 않고 주변에 나누고 싶어 지원했습니다.
 - **인식한 문제**: 해커톤에 나가는 학생·교직원이 'AI를 실제로 어떻게 써야 하는지' 물어볼 창구가 없었습니다.
 - **담당**: 2026.09.11 인천대 AI/SW교육원 학생 AI 리더(AI:NU)로 임명됐습니다(지도교수 이현규). 교내 AI 게시판 관리, 해커톤 참가팀 헬프데스크 운영, 회차별 개인활동보고서 제출을 맡고 있습니다.
-- **처리한 일**: 1회차(9.14–10.11)에는 AI:NU로 합천 여행 플랫폼을 기획·제작하고 그 과정을 보고서로 정리했습니다. 2회차(10.12–11.11)에는 사회복지학과 학생 멘토링의 AI 학생리더로 출범(11.10)했고, 몽골 11-11 민원 데이터 연구에 AI:NU를 적용했습니다.
-- **얻은 능력·깨달음**: 툴 목록보다 '이렇게 만들었다'는 완성 사례를 보여줄 때 설명이 가장 잘 전달된다는 걸 배웠습니다.
+- **처리한 일**: 해커톤 주제2(도서 지역 생필품·의약품 공동구매 및 배송 관리 대시보드) 참가팀을 맡아, 경쟁력 있는 기능 SPEC과 DB 설계를 담은 보고서를 작성해 지도교수님께 제출했습니다. 이후 챌린지 측 요청에 맞춰 기존 문제정의 중 다르게 활용한 부분과 추가한 기능·DB를 중심으로 한 문제해결 발표자료를 새로 만들어 발표했고, 사회복지학과 학생 멘토링의 AI 학생리더로도 출범(11.10)했습니다.
+- **고친 것**: 발표 직전 챌린지 측 요구사항이 "전체 시연"에서 "보고서 중심 문제해결 설명"으로 바뀌면서, 발표 대본과 자료 구성을 짧은 시간 안에 다시 맞춰 현장에서 혼선 없이 진행되도록 정리했습니다.
+- **아끼거나 막은 것**: 보고서의 실제 순서에 맞춰 설명 구조를 미리 짜 둔 덕분에, 5분이라는 짧은 발표 시간 안에 같은 활용과 다른 활용·추가 기능을 헷갈리지 않고 구분해 전달할 수 있었습니다.
+- **키운 것·성과**: 해커톤 SPEC 보고서를 준비하며 공공데이터 API(KOMSA 등)를 직접 찾아 검증하고, 기능 설계부터 DB 테이블 구조까지 스스로 설계해보는 경험으로 역할을 넓혔습니다.
+- **갈등·어려움과 극복**: 발표에서 "무엇을 설명하고 무엇을 생략해야 하는지" 기준이 처음엔 모호해, 발표 구성을 여러 차례 다시 짜야 했습니다.
+- **얻은 능력·깨달음**: 발표에서는 기능을 나열하기보다, 실제로 "이렇게 다르게 썼다/이렇게 추가했다"는 결과물을 직접 보여줄 때 설명이 가장 잘 전달된다는 걸 배웠습니다.
 - **앞으로 쓸 곳**: 팀에 새 툴을 들이거나 반복 업무를 자동화할 때, 동료가 바로 따라 할 수 있는 사례와 가이드를 만들어 퍼뜨리겠습니다.
 - Keywords: AI literacy, Helpdesk, Program ops
 
@@ -374,13 +382,13 @@ I try new editing features first, then check the response in numbers.
 *초등학생 16명에게 'AI도 틀린다'를 직접 보여줬습니다*
 - **왜 했나**: 학교는 AI 사용법뿐 아니라 AI의 한계까지 가르치길 원했습니다. 연구에서 AI 결과를 비교·검증해 온 경험을 학생 눈높이로 옮겨 보고 싶었습니다.
 - **인식한 문제**: 아이들은 AI가 틀리는 걸 직접 봐야 이해하는데, 12차시 구성 안에 목적이 겹치는 차시(4차시와 12차시 모두 그림 생성 프롬프트 실습)가 있었습니다.
-- **담당**: 원광초 5·6학년 16명(4개 조) 대상 3일 12차시 캠프의 멘토 4명 중 한 명으로, 1~3차시(1일차) 메인 멘토를 맡고 담당 선생님께 드릴 운영보고서를 썼습니다. 백석고에서는 학생 연구를 돕는 AI 멘토링과 AI 도구 가이드를 맡았습니다.
-- **처리한 일**: 1일차를 이끌고, 캠프의 데이터 편향 시연('치우친 자료 실험실'), Teachable Machine 가위바위보 실습, AI 가짜 판별 수업에 함께했습니다. 고등학생에게는 제가 연구에 실제로 쓰는 AI 도구(Claude, 비전 AI 3종, Antigravity)를 정리한 활동계획서를 만들어 지도했습니다.
+- **담당**: 원광초 5·6학년 16명(4개 조) 대상 3일 12차시 캠프의 멘토 4명 중 한 명으로, 1~3차시(1일차) 메인 멘토를 맡고 담당 선생님께 드릴 운영보고서를 썼습니다. 백석고에서는 학생 연구를 돕는 AI 멘토링과 AI 도구 가이드를 맡았습니다. 학교 배정 전 같은 학교 멘토들과의 사전 미팅에서 사실상 조장 역할을 맡았습니다.
+- **처리한 일**: 8월 4일 사전 미팅에서 수업 진행 방식과 준비물을 정리하고, 회의록 겸 보고서를 작성해 멘토별 필요 물품을 담당 선생님께 한 번에 전달했습니다. 1일차를 이끌고, 캠프의 데이터 편향 시연('치우친 자료 실험실'), Teachable Machine 가위바위보 실습, AI 가짜 판별 수업에 함께했습니다. 고등학생에게는 제가 연구에 실제로 쓰는 AI 도구(Claude, 비전 AI 3종, Antigravity)를 정리한 활동계획서를 만들어 지도했습니다.
 - **고친 것**: 차시 구성을 다시 확인하다 4차시와 12차시 목적이 겹치는 걸 발견해, 12차시를 중학교 프로그램 '진짜일까, AI가 만들어낸 가짜일까'로 바꾸고 메인 멘토를 조정하자고 제안했습니다.
 - **아끼거나 막은 것**: 12차시 중 한 차시가 같은 내용을 반복하는 데 쓰이는 걸 막았습니다.
 - **키운 것·성과**: 12차시를 모두 마쳤고, 담당 선생님께 '매우 좋은 교육'이라는 평가를 받았으며 학부모 만족도도 높았습니다. 운영보고서를 학교에 제출했습니다.
-- **갈등·어려움과 극복**: 차시를 바꾸려면 다른 멘토가 맡은 부분을 건드려야 했습니다. 문제만 지적하지 않고 대체 프로그램과 담당자 조정안까지 같이 가져가 팀이 빠르게 결정할 수 있게 했습니다.
-- **얻은 능력·깨달음**: 마지막 더블체크는 군더더기가 아니라 품질을 지키는 일이라는 것, 그리고 어려운 개념은 설명보다 직접 겪게 할 때 빨리 전달된다는 걸 배웠습니다.
+- **갈등·어려움과 극복**: 처음 모인 멘토들 사이에 방향을 잡는 사람이 없어 회의가 겉돌았습니다. 제가 먼저 "이렇게 진행하자"는 구체적인 안을 내고 회의록으로 정리해 공유하자 역할과 준비물이 빠르게 정해졌습니다. 이후 차시 구성을 다시 확인하다 4차시와 12차시의 목적이 겹치는 걸 발견했을 때도, 다른 멘토의 차시를 바꾸는 일이라 문제만 지적하지 않고 대체 프로그램과 담당자 조정안까지 함께 제시했습니다.
+- **얻은 능력·깨달음**: 마지막 더블체크는 군더더기가 아니라 품질을 지키는 일이라는 것, 그리고 어려운 개념은 설명보다 직접 겪게 할 때 빨리 전달된다는 걸 배웠습니다. 처음 모인 팀에서는 먼저 구체적인 안을 내고 기록으로 남기는 사람이 팀을 움직인다는 것도 배웠습니다.
 - **앞으로 쓸 곳**: 교육·고객 응대·발표 업무에서는 상대 눈높이로 풀어 설명하고, 어떤 프로젝트든 일정과 구성의 최종 점검을 맡겠습니다.
 - Keywords: Mentoring, AI education
 
@@ -460,10 +468,10 @@ I try new editing features first, then check the response in numbers.
 - **역할**: 7인 팀장 · 기획 · 프론트엔드 · 예산 · SNS
 - **기여도**: 70%
 - **문제**: 외국인 관광객의 팝업스토어 인지도는 약 40%로, 전체 인지도(약 80%)와 40%p 차이가 났습니다. 팝업은 짧게 열리고 홍보는 거의 한국어로만 이뤄져 외국인은 알지도, 찾아가지도 못했습니다.
-- **접근**: 추측 대신 실제 관광객 앞에서 세 차례 검증했습니다. 부산(8/7–10), 성수(8/21), 인천공항(9/5)·부산항(9/11–12) 현장 UT마다 깨진 부분(카카오맵 핀 오류, 예약 흐름, 번역)을 고치고 다시 확인했습니다. 홍보는 국내 채널(에브리타임·단톡방·SNS)과 함께 샤오홍슈 인플루언서를 붙여 중화권 여행자에게 직접 닿도록 설계했습니다.
+- **접근**: 추측 대신 실제 관광객 앞에서 세 차례 검증했습니다. 부산(8/7–10), 성수(8/21), 인천공항(9/5)·부산항(9/11–12) 현장 UT마다 깨진 부분(카카오맵 핀 오류, 예약 흐름, 번역)을 고치고 다시 확인했습니다. 홍보는 국내 채널(에브리타임·단톡방·SNS)과 함께 샤오홍슈 인플루언서를 붙여 중화권 여행자에게 직접 닿도록 설계했습니다. 첫 해커톤(7.24)에서 아이디어를 계획서와 예산까지 하루 만에 끝냈지만, 교수님이 "외국인에게 팝업이 왜 필요한가?"라는 근본 질문을 던졌습니다. 방향을 다시 검토한 끝에 핵심 아이디어는 지키고 새 아이디어를 더해 발표했고, 이후 세부사업계획서와 예산안을 10차까지 고쳐 KF 승인을 받았습니다.
 - **내 역할**: 7명의 일정·역할을 이끌며 AI 코딩 툴로 React 웹앱을 직접 개발했습니다. 예산은 엑셀 집행내역을 직접 붙잡고, KF가 식비 상한 등 기준 위반을 지적할 때마다 여러 차례 다시 짜서 집행률 100.1%, 전 건 증빙으로 마무리했습니다. 인스타그램 @odigo_kf5를 운영하며 팀원들에게 Claude로 게시물 초안을 만드는 자동화 방법을 알려줘 짧은 마감 안에 꾸준히 게시물을 올렸고, 샤오홍슈 인플루언서 섭외 브리핑과 성과 보고서 작성도 맡았습니다.
 - **결과**: 실사용자 205명 검증, 저장→방문 전환율 13.3% · 인스타 팔로워 937명 · 샤오홍슈 노출 7,736회·조회 2,090회·반응 303회 · 현장에서 만난 외국인들이 지금도 사용 중.
-- **기능**: 국가·언어 선택으로 시작, 7개 언어 실시간 번역(DeepL); 관심사(뷰티&패션·K-Pop·라이프스타일·푸드·캐릭터) 선택으로 맞춤 추천; 스와이프로 팝업 발견, '예약 가능' 표시; 카카오맵 '내 주변 팝업' + 카테고리 필터·경로 안내; 방문 리뷰 + 원클릭 '번역하기'; GA4로 퍼널 측정: 국가선택 75 → 관심사 68 → 저장 45 → 상세 37 → 방문인증 6; 인스타 현장 답사일지 시리즈: 성수·인천·부산역 및 서면·전포; 샤오홍슈 인플루언서 2명: 여성 92%, 18–34세 80%, 해외 시청 32% (대표 게시물 기준)
+- **기능**: 국가·언어 선택으로 시작, 7개 언어 실시간 번역(DeepL); 관심사(뷰티&패션·K-Pop·라이프스타일·푸드·캐릭터) 선택으로 맞춤 추천; 스와이프로 팝업 발견, '예약 가능' 표시; 카카오맵 '내 주변 팝업' + 카테고리 필터·경로 안내; 방문 리뷰 + 원클릭 '번역하기'; GA4로 퍼널 측정: 국가선택 75 → 관심사 68 → 저장 45 → 상세 37 → 방문인증 6; 인스타 현장 답사일지 시리즈: 성수·인천·부산역 및 서면·전포; 샤오홍슈 인플루언서 2명: 여성 92%, 18–34세 80%, 해외 시청 32% (대표 게시물 기준); 인플루언서별 성과 분석 보고서: 유입 경로(동영상 추천 71.2%), 시청자(여성 92%, 18–34세 80%, 해외 32%), 시청 지표(커버 클릭률 65.1%, 5초 시청 완료율 44.5%) 분석, 앱 유입 측정을 위한 GA4·UTM 추적 제안
 - **링크**: [odigoguide.com](https://www.odigoguide.com) · [Instagram @odigo_kf5](https://www.instagram.com/odigo_kf5)
 
 ### 자원봉사 경험이 지역사회 소속감을 매개로 지속참여의도에 미치는 영향: 도농 차이 | 2026.07 – 2026.11
@@ -575,9 +583,9 @@ I try new editing features first, then check the response in numbers.
 - 2022.03 – 2027.02 · 국립인천대학교 문헌정보학과 · inu
 - 2020.03 – 2022.01 · 매화고등학교
 
-- 2026.11.06 · 국제개발협력 이해증진교육 2026 · 1회차 · 인천국제개발협력센터 · 인천대 미추홀캠퍼스 창업다락 · 2시간 · 국제개발협력 사업과 글로벌 트렌드, 프로젝트형 사업의 이해. 핵심 메시지는 '드러난 문제(증상)'와 '진짜 원인'의 빙산 구조로, '무엇을 지어줄까?'가 아니라 '무엇이, 왜 문제인가?'에서 출발하는 것이 변화 설계자의 핵심 역량이라는 것. 2회차(11.20)는 KOICA 해외봉사·안전교육·진로 특강이며, 2회 모두 참여 시 수료증 발급.
-- 2026.07 – 09 · KF 디지털 공공외교 아카데미 · 해커톤 교육 · 한국국제교류재단 · 이수 시간 입력 · 교육 내용을 입력하세요.
-- 2026.07 · AI 멘토 사전교육 · 8시간 · 주관기관 입력 · 교육 내용을 입력하세요.
+- 2026.11.06 · 국제개발협력 이해증진교육 · 코이카 실무자에게 듣는 ODA 사업의 이해 · 인천국제개발협력센터 · 인천대 미추홀캠퍼스 · 2026.11.06 · 2시간 · 교과서 속 개념이 아니라 실무자가 ODA 사업을 어떤 구조로 설계하고 성과를 관리하는지 듣고 싶어 신청했습니다. 강의를 실시간으로 정리하며 헷갈리는 개념은 바로 찾아보고, 원칙과 현실이 부딪히는 지점을 중심으로 질문을 준비했습니다. · 프로그램·프로젝트·비즈니스: 수원국의 큰 개발 목표(프로그램) 안에서 코이카가 기간·예산·목표가 정해진 한 조각(프로젝트)을 맡고, 민간과의 협력(비즈니스)으로 원조 이후에도 사업이 이어지게 합니다. · '무엇을 지어줄까?'가 아니라 '무엇이, 왜 문제인가?': 학교를 지어도 통학 거리나 농번기 노동이 원인이면 출석률은 오르지 않습니다. · PDM: 투입 → 활동 → 산출물 → 목적 → 목표를 한 장에 정리하고, 단계마다 지표·검증수단·외부 가정을 적어 사업 논리를 점검합니다. · 실무의 현실: 예산 집행률이 다음 해 예산과 수원국과의 신뢰로 직결됩니다. ODA는 좋은 일을 하는 것을 넘어 문제를 정확히 정의하고 해결 논리를 설계·증명하는 일이라는 것, 그리고 충분한 문제 분석과 빠른 집행 사이의 긴장이 있다는 것을 배웠습니다. 앞으로 어떤 기획이든 '무엇을 만들까'보다 '무엇이 왜 문제인가'를 먼저 묻겠습니다.
+- 2026.07.13 · KF 디지털 공공외교 아카데미 · 콘텐츠 제작 & AI 툴 실습 · 한국국제교류재단 · 2026.07.13 · 해커톤 사전교육 · 오전에는 인스타그램 콘텐츠 기획·제작을 실습했고, 오후에는 Gemini 딥리서치로 시장을 조사하는 법과 Antigravity로 웹 서비스 화면을 만들고 배포하는 과정까지 따라갔습니다. 기초 설명 없이 빠르게 진행돼 처음엔 헤맸지만, 짧은 명령 몇 줄로 작동하는 웹페이지가 만들어지는 걸 직접 보며 AI 도구의 가능성을 체감했습니다. 이때 배운 GitHub 연동·배포를 혼자 더 익혀, 이후 합천 여행 사이트와 이 포트폴리오 사이트를 만들었고 학생 AI 리더에도 선발됐습니다.
+- 2026.07.30 · 대학생 AI 멘토 사전교육 · 서울 동대문 · 2026.07.30 · 온라인 + 대면 · 09:00–18:00 · 초·중·고 학생에게 AI 도구를 가르칠 대학생 멘토 대상 교육입니다. 초등 고학년 팀(10명)에서 각자 한 차시씩 맡아 시연하고, 프로그램을 어떻게 발전시킬지 회의해 발표했습니다. 참여도가 제각각인 큰 팀에서 짧은 시간 안에 결과를 내려면, 누가 먼저 구조를 잡아 주는 게 중요하다는 걸 체감했습니다.
 - 2026.03.28 · 제1기 Go WHO Workshop (서울) · 한국보건복지인재원 · 6시간 · WHO 채용 구조와 JPO·인턴십 등 진입 경로를 배우고, 현직자 오찬 세션에 참여했습니다.
 
 ## 수강 과목

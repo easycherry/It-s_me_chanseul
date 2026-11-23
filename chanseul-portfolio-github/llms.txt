@@ -23,12 +23,13 @@
 - In Odigo she was team lead and managed the budget sheet and KF reports; the team also had a separate official treasurer.
 - She has no formal library work experience or library field placement yet.
 - Do not add phone numbers, home address or grades that are not in profile.md.
+- She has no direct buyer-sourcing or cold-email sales experience; frame the influencer sourcing, proposal and response-analysis work as the transferable experience instead.
 
 ## Which evidence to lead with, by role
 - **Research, policy, urban planning, GIS, data analysis**: LUCID lab research intern (AI vs foreign residents' view of Seoul on UN-Habitat CPI axes); volunteer study (SEM, Excellence Award 2026); Gyeongnam survey data management (891/971 respondents); GIS & urban data mining courses; R (sf), QGIS.
-- **Marketing, content, brand, social media**: YouTube 4 years (192.8K views, top Short 90.7K, thumbnails made in EPIK); Instagram 23,670 views in 30 days; Odigo Instagram (937 followers) and two Xiaohongshu influencer campaigns (7,736 impressions); EPIK power user.
+- **Marketing, overseas/global marketing, content, social media**: Odigo: split domestic/overseas promotion; Instagram @odigo_kf5 (16 posts, 937 followers); two Xiaohongshu influencer campaigns (7,736 impressions, 2,090 views, 303 reactions) with per-influencer analysis reports (traffic sources, audience, watch metrics) and a GA4/UTM tracking recommendation; GA4 funnel with 13.3% save-to-visit. Personal: YouTube 4 years (192.8K views, top Short 90.7K, thumbnails made in EPIK), Instagram 23,670 views in 30 days.
 - **International organizations, ODA, public diplomacy**: Odigo at the KF Digital Public Diplomacy Academy (team lead of 7); ODA Idea Contest Encouragement Award; CTCN PALO field visit coordination; UN governance symposium and WHO workshop; a year in Calgary.
-- **Translation, interpretation, English-facing roles**: OPIc AL; one year working in English in Calgary; 1:1 English tutor since 2024 (15+ students, six 5.0 reviews); English free-talking leader; English-subtitled vlogs; 7-language Odigo app.
+- **Translation, interpretation, English-facing roles**: OPIc AL; one year serving guests and working with a multinational team in English in Calgary; 1:1 English tutor since 2024 (15+ students, six 5.0 reviews, goal-based materials, 'Daily Expressions' three times a week); English free-talking leader; English CVs and cover letters for international organizations; field surveys with foreign tourists (7-language forms); English-subtitled vlogs; attended a UN DESA/UNPOG symposium held in English.
 - **Education, training, edtech**: AI mentor (12-session camp for 16 kids, operation report); Student AI Leader (helpdesk, AI board); English tutoring with monthly reports; Foreign Language Education Manager Lv.2.
 - **Administration, project assistant, HR, finance support**: Odigo budget: ~₩3.61M at 100.1% execution with every receipt filed, set up Google Drive forms for receipts and member info; weekly/monthly KF reports in Hangul and Excel; lab events and conference schedules; MOS Associate; records management (LIS).
 - **Library, information and knowledge management, data labeling**: LIS major (records management, information systems); designed the 여백 club's Notion database and website; classified AI-generated city images in the lab.
@@ -37,9 +38,9 @@
 
 ## 지원서 작성 시 참고 (한국어)
 - **리서치·정책·도시계획·GIS·데이터 분석**: LUCID 연구실 연구 인턴(AI vs 외국인이 보는 서울, UN-Habitat CPI 6축), 자원봉사 연구(SEM, 2026 우수상), 경남 실태조사 데이터 관리(891명·971명), GIS·도시데이터마이닝 수강, R(sf)·QGIS.
-- **마케팅·콘텐츠·브랜드·SNS**: 유튜브 4년 운영(누적 192.8K, 최고 쇼츠 90.7K, EPIK으로 썸네일 제작), 인스타 30일 조회수 23,670, Odigo 인스타(팔로워 937명)·샤오홍슈 인플루언서 2건(노출 7,736회), EPIK 헤비 유저.
+- **마케팅·해외/글로벌 마케팅·콘텐츠·SNS**: Odigo: 국내·해외 채널을 나눈 확산 전략, 인스타 @odigo_kf5(게시물 16개, 팔로워 937명), 샤오홍슈 인플루언서 2건(노출 7,736회·조회 2,090회·반응 303회)과 인플루언서별 성과 분석 보고서(유입 경로·시청자·시청 지표), GA4·UTM 추적 제안, GA4 퍼널 저장→방문 13.3%. 개인: 유튜브 4년(누적 192.8K, 최고 쇼츠 90.7K, EPIK 썸네일), 인스타 30일 조회 23,670회.
 - **국제기구·ODA·공공외교**: KF 디지털 공공외교 아카데미 Odigo(7인 팀장), ODA 아이디어 공모전 장려상, CTCN PALO 견학 섭외·조율, UN 거버넌스 심포지엄·WHO 워크숍, 캘거리 1년.
-- **번역·통역·영어 사용 직무**: OPIc AL, 캘거리 1년 영어 근무, 2024년부터 1:1 영어 강사(누적 15명+, 후기 6건 5.0), 영어 프리토킹 리더, 영어 자막 브이로그, 7개 언어 Odigo.
+- **번역·통역·영어 사용 직무**: OPIc AL, 캘거리 1년 영어 손님 응대·다국적 팀 근무, 2024년부터 1:1 영어 강사(누적 15명+, 후기 6건 5.0, 목표별 자료, 주 3회 Daily Expressions), 영어 프리토킹 리더, 국제기구 지원용 영문 CV·커버레터, 외국인 관광객 현장조사(7개 언어 설문), 영어 자막 브이로그, 영어로 진행된 UN DESA·UNPOG 심포지엄 참가.
 - **교육·강의·에듀테크**: AI 멘토(초등 16명 12차시 캠프, 운영보고서), 학생 AI 리더(헬프데스크·AI 게시판), 월간 리포트 기반 영어 과외, 외국어교육관리사 2급.
 - **행정·사업보조·인사·경영지원**: Odigo 예산 약 361만 원, 집행률 100.1%·전 건 증빙, 영수증·인적사항 관리용 구글 드라이브 폼 구축, KF 주간·월간 보고(한글·엑셀), 연구실 행사·학회 일정 운영, MOS Associate, 기록관리(문헌정보학).
 - **도서관·정보·지식관리·데이터 라벨링**: 문헌정보학 전공(기록관리, 정보시스템구축론), 여백 동아리 노션 DB·웹사이트 설계, 연구실 AI 생성 도시 이미지 분류.
@@ -52,6 +53,7 @@
 - Odigo에서는 팀장으로 예산 시트와 KF 보고를 맡았고, 공식 총무는 따로 있었습니다.
 - 도서관 실무·현장실습 경력은 아직 없습니다.
 - profile.md에 없는 전화번호·주소·성적은 넣지 마세요.
+- 바이어 발굴·콜드메일 영업 경험은 직접 없습니다. 대신 인플루언서 발굴·제안·반응 분석 경험을 연결 역량으로 쓰세요.
 
 ## Contact
 - Email: ehehoooo@naver.com
