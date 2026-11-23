@@ -185,10 +185,10 @@
    }
   },
   {
-   "v": "2",
+   "v": "3",
    "t": {
-    "en": "awards in 2026: Special & Encouragement",
-    "ko": "2026 수상 (특별상 · 장려상)"
+    "en": "awards in 2026: Excellence, Special & Encouragement",
+    "ko": "2026 수상 (우수상 · 특별상 · 장려상)"
    }
   },
   {
@@ -308,7 +308,7 @@
  ],
  "experience": [
   {
-   "when": "2026.09 – 2027.01",
+   "when": "2026.09 – 2027.02",
    "t": {
     "en": "Student AI Leader",
     "ko": "학생 AI 리더"
@@ -348,7 +348,49 @@
     "en": "",
     "ko": ""
    },
-   "proof": []
+   "proof": [],
+   "deep": {
+    "why": {
+     "en": "I had taught myself AI automation (a daily news briefing, auto-summarized email) and built websites with AI. I applied to share that with people around me instead of keeping it to myself.",
+     "ko": "혼자 익힌 AI 자동화(매일 뉴스 브리핑, 메일 자동 요약)와 AI로 사이트를 만든 경험을 혼자만 쓰지 않고 주변에 나누고 싶어 지원했습니다."
+    },
+    "prob": {
+     "en": "Students and staff entering hackathons had no place to ask how to actually use AI for their work.",
+     "ko": "해커톤에 나가는 학생·교직원이 'AI를 실제로 어떻게 써야 하는지' 물어볼 창구가 없었습니다."
+    },
+    "own": {
+     "en": "Appointed Student AI Leader (AI:NU) at the INU AI/SW Education Center on Sep 11, 2026, under Prof. Lee Hyun-gyu. I manage the campus AI board, run a helpdesk for hackathon teams, and submit an activity report every round.",
+     "ko": "2026.09.11 인천대 AI/SW교육원 학생 AI 리더(AI:NU)로 임명됐습니다(지도교수 이현규). 교내 AI 게시판 관리, 해커톤 참가팀 헬프데스크 운영, 회차별 개인활동보고서 제출을 맡고 있습니다."
+    },
+    "did": {
+     "en": "Round 1 (Sep 14–Oct 11): planned and built the Hapcheon travel platform with AI:NU and reported how I did it. Round 2 (Oct 12–Nov 11): launched as the AI student leader for a Social Welfare students' mentoring group (Nov 10) and applied AI:NU to my research on Mongolia's 11-11 citizen-complaint data.",
+     "ko": "1회차(9.14–10.11)에는 AI:NU로 합천 여행 플랫폼을 기획·제작하고 그 과정을 보고서로 정리했습니다. 2회차(10.12–11.11)에는 사회복지학과 학생 멘토링의 AI 학생리더로 출범(11.10)했고, 몽골 11-11 민원 데이터 연구에 AI:NU를 적용했습니다."
+    },
+    "fix": {
+     "en": "",
+     "ko": ""
+    },
+    "save": {
+     "en": "",
+     "ko": ""
+    },
+    "grow": {
+     "en": "",
+     "ko": ""
+    },
+    "conf": {
+     "en": "",
+     "ko": ""
+    },
+    "learn": {
+     "en": "Explanations land best when people can see a finished example they could copy, not just a list of tools.",
+     "ko": "툴 목록보다 '이렇게 만들었다'는 완성 사례를 보여줄 때 설명이 가장 잘 전달된다는 걸 배웠습니다."
+    },
+    "next": {
+     "en": "When a team adopts a new tool or automates repetitive work, I'll make short examples and guides so colleagues can follow right away.",
+     "ko": "팀에 새 툴을 들이거나 반복 업무를 자동화할 때, 동료가 바로 따라 할 수 있는 사례와 가이드를 만들어 퍼뜨리겠습니다."
+    }
+   }
   },
   {
    "when": "2026.07 – 2026.12",
@@ -374,8 +416,8 @@
      "ko": "아이들은 직접 겪어봐야 이해한다고 보고, 설명보다 시연과 실습 위주로 차시를 짰습니다."
     },
     "a": {
-     "en": "As lead mentor for sessions 1–3 of a 12-session camp for 16 fifth- and sixth-graders, I ran a 'biased data lab' demo and Teachable Machine practice, and wrote the operation report. For high schoolers, I made a guide to the AI tools I use in my own research.",
-     "ko": "초등 5·6학년 16명 대상 12차시 캠프에서 1~3차시 메인 멘토로 '치우친 자료 실험실' 시연과 Teachable Machine 실습을 운영하고 운영보고서를 썼습니다. 고등학생에게는 제가 연구에 쓰는 AI 도구 가이드를 만들어 지도했습니다."
+     "en": "Lead mentor for sessions 1–3 (day 1) of a 12-session camp for 16 fifth- and sixth-graders; took part in the data-bias demo and Teachable Machine practice, and wrote the operation report. For high schoolers, I made a guide to the AI tools I use in research.",
+     "ko": "초등 5·6학년 16명 대상 12차시 캠프에서 1~3차시(1일차) 메인 멘토를 맡고, 데이터 편향 시연과 Teachable Machine 실습에 함께했으며 운영보고서를 썼습니다. 고등학생에게는 제가 연구에 쓰는 AI 도구 가이드를 만들어 지도했습니다."
     },
     "r": {
      "en": "Completed all 12 sessions and submitted the report to the school; high school mentoring continues.",
@@ -387,10 +429,52 @@
     "ko": "초등학생 16명에게 'AI도 틀린다'를 직접 보여줬습니다"
    },
    "fit": {
-    "en": "I explain complex ideas at the listener's level, which carries into teaching, customer-facing work and presentations.",
-    "ko": "어려운 개념을 듣는 사람 눈높이로 풀어내는 역량을 교육·고객 응대·발표 업무에 그대로 쓰겠습니다."
+    "en": "",
+    "ko": ""
    },
-   "proof": []
+   "proof": [],
+   "deep": {
+    "why": {
+     "en": "The school wanted students to learn AI's limits, not just how to use it. In my research I compare and check AI outputs, so I wanted to bring that to students at their level.",
+     "ko": "학교는 AI 사용법뿐 아니라 AI의 한계까지 가르치길 원했습니다. 연구에서 AI 결과를 비교·검증해 온 경험을 학생 눈높이로 옮겨 보고 싶었습니다."
+    },
+    "prob": {
+     "en": "Children understand AI best by seeing it fail, but the 12-session plan had two sessions with the same goal (session 4 and 12, both image-prompt practice).",
+     "ko": "아이들은 AI가 틀리는 걸 직접 봐야 이해하는데, 12차시 구성 안에 목적이 겹치는 차시(4차시와 12차시 모두 그림 생성 프롬프트 실습)가 있었습니다."
+    },
+    "own": {
+     "en": "One of four mentors in a 3-day, 12-session camp for 16 fifth- and sixth-graders (4 groups) at Wonkwang Elementary; lead mentor for sessions 1–3 (day 1); wrote the operation report for the teacher. For Baekseok High School, research-support mentoring with an AI-tool guide.",
+     "ko": "원광초 5·6학년 16명(4개 조) 대상 3일 12차시 캠프의 멘토 4명 중 한 명으로, 1~3차시(1일차) 메인 멘토를 맡고 담당 선생님께 드릴 운영보고서를 썼습니다. 백석고에서는 학생 연구를 돕는 AI 멘토링과 AI 도구 가이드를 맡았습니다."
+    },
+    "did": {
+     "en": "Led day 1 and took part in the camp's data-bias demo ('biased data lab'), Teachable Machine rock-paper-scissors practice and AI-fake detection. For high schoolers, I wrote an activity plan of AI tools I actually use in research (Claude, three vision AIs, Antigravity).",
+     "ko": "1일차를 이끌고, 캠프의 데이터 편향 시연('치우친 자료 실험실'), Teachable Machine 가위바위보 실습, AI 가짜 판별 수업에 함께했습니다. 고등학생에게는 제가 연구에 실제로 쓰는 AI 도구(Claude, 비전 AI 3종, Antigravity)를 정리한 활동계획서를 만들어 지도했습니다."
+    },
+    "fix": {
+     "en": "Double-checking the session plan, I found sessions 4 and 12 had the same goal and proposed replacing session 12 with a middle-school program, 'Real or AI-made fake?', with a new lead mentor.",
+     "ko": "차시 구성을 다시 확인하다 4차시와 12차시 목적이 겹치는 걸 발견해, 12차시를 중학교 프로그램 '진짜일까, AI가 만들어낸 가짜일까'로 바꾸고 메인 멘토를 조정하자고 제안했습니다."
+    },
+    "save": {
+     "en": "Kept one of twelve sessions from being spent repeating the same lesson.",
+     "ko": "12차시 중 한 차시가 같은 내용을 반복하는 데 쓰이는 걸 막았습니다."
+    },
+    "grow": {
+     "en": "Finished all 12 sessions; the teacher called it 'a very good program' and parent satisfaction was high. The report was submitted to the school.",
+     "ko": "12차시를 모두 마쳤고, 담당 선생님께 '매우 좋은 교육'이라는 평가를 받았으며 학부모 만족도도 높았습니다. 운영보고서를 학교에 제출했습니다."
+    },
+    "conf": {
+     "en": "Changing a session meant touching a teammate's part. Instead of only pointing out the overlap, I brought a ready replacement and who could lead it, so the team could decide quickly.",
+     "ko": "차시를 바꾸려면 다른 멘토가 맡은 부분을 건드려야 했습니다. 문제만 지적하지 않고 대체 프로그램과 담당자 조정안까지 같이 가져가 팀이 빠르게 결정할 수 있게 했습니다."
+    },
+    "learn": {
+     "en": "A final check is not extra work; it is what protects quality. And hard ideas reach people faster through experience than explanation.",
+     "ko": "마지막 더블체크는 군더더기가 아니라 품질을 지키는 일이라는 것, 그리고 어려운 개념은 설명보다 직접 겪게 할 때 빨리 전달된다는 걸 배웠습니다."
+    },
+    "next": {
+     "en": "In education, customer-facing and presentation work, I'll explain at the listener's level; in any project, I'll own the final check of schedules and structure.",
+     "ko": "교육·고객 응대·발표 업무에서는 상대 눈높이로 풀어 설명하고, 어떤 프로젝트든 일정과 구성의 최종 점검을 맡겠습니다."
+    }
+   }
   },
   {
    "when": "2025.09 – 2026.12",
@@ -432,10 +516,52 @@
     "ko": "AI가 보는 서울과 사람이 보는 서울의 차이를 데이터로 보였습니다"
    },
    "fit": {
-    "en": "I turn opinions and perceptions into comparable data, useful in research, planning and marketing analysis alike.",
-    "ko": "사람들의 인식을 비교 가능한 데이터로 바꾸는 경험을 리서치·기획·마케팅 분석 업무에 쓰겠습니다."
+    "en": "",
+    "ko": ""
    },
-   "proof": []
+   "proof": [],
+   "deep": {
+    "why": {
+     "en": "I joined the lab as a RISE-scholarship undergraduate researcher and continued as a research intern, to turn what I learned in urban administration into real research.",
+     "ko": "RISE 장학 학부연구생으로 연구실에 들어와 연구 인턴으로 이어 활동했습니다. 도시행정에서 배운 분석을 실제 연구로 해 보고 싶었습니다."
+    },
+    "prob": {
+     "en": "City-image research has only looked at what people think, yet AI is now how many people first 'see' a city. And AI answers change from session to session, which makes fair comparison hard.",
+     "ko": "도시 이미지 연구는 사람의 인식만 다뤄 왔지만, 이제는 AI가 도시를 처음 소개하는 창구가 됐습니다. 게다가 AI 답변은 세션마다 달라져 공정한 비교가 어려웠습니다."
+    },
+    "own": {
+     "en": "1) My thesis research comparing three vision AIs with foreign residents' views of Seoul. 2) Data management and cleaning of the Gyeongnam volunteer survey (2022: 891, 2025: 971 respondents) and oversight of the analysis. 3) Leading the lab's conference schedule and department events. 4) Arranging a high school visit to CTCN PALO.",
+     "ko": "① 비전 AI 3종과 외국인 인식을 비교하는 졸업논문 연구 ② 경남 자원봉사 실태조사(2022 891명·2025 971명) 데이터 관리·정제와 분석 총괄 ③ 연구실 학회 일정·학과 행사 운영 리더 ④ CTCN PALO 고등학생 견학 섭외를 맡았습니다."
+    },
+    "did": {
+     "en": "Classified AI-generated city images; ran GPT-5.1 Vision, Gemini 2.0 and Claude 3.7 Vision with logged-out sessions and a fixed prompt protocol, and compared them with 2025 Seoul Survey foreign respondents on the six UN-Habitat CPI axes. On Jun 5, 2026 I coordinated a student field visit to CTCN PALO at Incheon G-Tower, including logistics and an executive briefing.",
+     "ko": "AI 생성 도시 이미지를 분류하고, GPT-5.1 Vision·Gemini 2.0·Claude 3.7 Vision에 비로그인 세션과 표준 프롬프트 프로토콜을 적용해 2025 서울서베이 외국인 응답과 UN-Habitat CPI 6개 축으로 비교했습니다. 2026.06.05에는 인천 G-Tower CTCN PALO 고등학생 현장견학의 일정·동선을 조율하고 임원 브리핑을 확보했습니다."
+    },
+    "fix": {
+     "en": "Controlled AI answer drift with logged-out sessions and one fixed prompt, so the three models could be compared on equal terms.",
+     "ko": "비로그인 세션과 고정 프롬프트로 AI 답변 편차를 통제해, 세 모델을 같은 조건에서 비교할 수 있게 만들었습니다."
+    },
+    "save": {
+     "en": "",
+     "ko": ""
+    },
+    "grow": {
+     "en": "Found that AI ranks skylines and nightlife highest while foreign residents rank culture and leisure highest, with the widest gap in information access. The volunteer study I managed reached the Gyeongnam contest final, was presented at a KORAIL conference, and won the Excellence Award at the 2026 Gyeongin Public Administration autumn conference.",
+     "ko": "AI는 스카이라인·야경을, 외국인은 문화·여가를 가장 높게 보며 격차가 가장 큰 축은 정보 접근성이라는 결과를 냈습니다. 데이터를 맡은 자원봉사 연구는 경남 공모전 본선, 한국철도공사 학술대회 발표, 2026 경인행정학회 추계학술대회 우수상으로 이어졌습니다."
+    },
+    "conf": {
+     "en": "In the volunteer study, the depopulated-area sample was small (N=88), so some hypotheses were not significant. Rather than hide it, we explained it as a sample limit, split community belonging into 'people' and 'place' attachment, and re-ran the model. That sharper version won the award.",
+     "ko": "자원봉사 연구에서 인구감소지역 표본이 작아(N=88) 일부 가설이 유의하지 않았습니다. 결과를 숨기지 않고 표본 한계로 설명한 뒤, 소속감을 '사람애착'과 '장소애착'으로 나눠 모형을 다시 돌렸고, 이렇게 다듬은 버전이 우수상을 받았습니다."
+    },
+    "learn": {
+     "en": "Trust in research comes from explaining unexpected results, not hiding them. And good analysis starts with agreeing on variable definitions and the codebook.",
+     "ko": "기대와 다른 결과를 숨기지 않고 설명할 때 연구가 신뢰를 얻는다는 것, 좋은 분석은 변수 정의와 코드북을 맞추는 데서 시작한다는 걸 배웠습니다."
+    },
+    "next": {
+     "en": "In research, planning and marketing analysis, I'll turn people's perceptions into comparable data and write it up as clear reports.",
+     "ko": "리서치·기획·마케팅 분석 업무에서 사람들의 인식을 비교 가능한 데이터로 바꾸고, 결과를 읽기 쉬운 보고서로 정리하겠습니다."
+    }
+   }
   },
   {
    "when": "2025.08 – 2026.08",
@@ -477,7 +603,49 @@
     "en": "",
     "ko": ""
    },
-   "proof": []
+   "proof": [],
+   "deep": {
+    "why": {
+     "en": "After earning the Foreign Language Education Manager Lv.2 at this institute (Apr 2025), I put it to use by leading group sessions.",
+     "ko": "같은 기관에서 외국어교육관리사 2급을 취득(2025.04)한 뒤, 배운 것을 그룹 세션 진행으로 이어갔습니다."
+    },
+    "prob": {
+     "en": "Each session mixed absolute beginners, advanced speakers and native speakers, so a few people easily took over the conversation.",
+     "ko": "한 세션에 왕초보, 상급자, 원어민이 함께 있어 몇몇이 대화를 독점하기 쉬웠습니다."
+    },
+    "own": {
+     "en": "Leading free-talking sessions for adult learners as a session leader.",
+     "ko": "성인 학습자 대상 영어 프리토킹 세션을 리더로 진행했습니다."
+    },
+    "did": {
+     "en": "Bridged conversations between learners and native speakers, and changed topics and turn-taking to fit each group's level.",
+     "ko": "학습자와 원어민 사이 대화를 연결하고, 그룹 수준에 맞춰 주제와 발언 순서를 바꿔 진행했습니다."
+    },
+    "fix": {
+     "en": "",
+     "ko": ""
+    },
+    "save": {
+     "en": "",
+     "ko": ""
+    },
+    "grow": {
+     "en": "",
+     "ko": ""
+    },
+    "conf": {
+     "en": "",
+     "ko": ""
+    },
+    "learn": {
+     "en": "A facilitator's job is not to talk well but to get everyone talking.",
+     "ko": "진행자의 역할은 말을 잘하는 게 아니라 모두가 말하게 만드는 것이라는 걸 배웠습니다."
+    },
+    "next": {
+     "en": "I'll use this in meetings, workshops and briefings where people with very different levels sit at the same table.",
+     "ko": "수준이 다른 사람들이 한자리에 모이는 회의·워크숍·설명회 진행에 쓰겠습니다."
+    }
+   }
   },
   {
    "when": "2024.08 – present",
@@ -520,7 +688,49 @@
     "en": "",
     "ko": ""
    },
-   "proof": []
+   "proof": [],
+   "deep": {
+    "why": {
+     "en": "I started in Aug 2024, right after a year of working in English in Calgary, to help people who need spoken English rather than test scores.",
+     "ko": "캘거리에서 1년간 영어로 일하고 돌아온 2024.08부터, 점수보다 '말하는 영어'가 필요한 사람들을 돕기 시작했습니다."
+    },
+    "prob": {
+     "en": "Busy working adults had shifting schedules and wanted real conversation, not test drills.",
+     "ko": "바쁜 직장인 수강생들은 일정이 자주 바뀌었고, 시험 대비보다 실제 회화를 원했습니다."
+    },
+    "own": {
+     "en": "Every part of 1:1 lessons on my own, from matching students via Soomgo to curriculum, lessons and feedback.",
+     "ko": "숨고를 통한 수강생 연결부터 커리큘럼, 수업, 피드백까지 1:1 수업 전 과정을 혼자 운영합니다."
+    },
+    "did": {
+     "en": "Made materials for each goal (daily talk, business, OPIc), sent 'Daily Expressions' three times a week, and wrote a formal monthly report for each student: new vocabulary and expressions, comparison with last month, and next month's focus.",
+     "ko": "목표별(일상회화·비즈니스·OPIc) 자료를 만들고, 주 3회 'Daily Expressions'를 보내며, 매월 수강생별로 새로 익힌 어휘·표현, 전월 대비 변화, 다음 달 목표를 담은 격식 있는 리포트를 씁니다."
+    },
+    "fix": {
+     "en": "Offered phone, video and in-person lessons so changing schedules didn't break the learning routine.",
+     "ko": "전화·화상·대면 수업을 병행해, 일정이 바뀌어도 수업 흐름이 끊기지 않게 했습니다."
+    },
+    "save": {
+     "en": "",
+     "ko": ""
+    },
+    "grow": {
+     "en": "15+ students over time, about 10 hours a week, and all six verified reviews rated 5.0.",
+     "ko": "누적 수강생 15명 이상, 주 10시간 내외 수업, 인증 후기 6건 모두 평점 5.0을 받았습니다."
+    },
+    "conf": {
+     "en": "",
+     "ko": ""
+    },
+    "learn": {
+     "en": "People feel their progress when you show it with concrete examples, month by month.",
+     "ko": "변화를 구체적인 예시로, 매달 꾸준히 보여줄 때 상대가 자신의 성장을 체감한다는 걸 배웠습니다."
+    },
+    "next": {
+     "en": "In customer care, education or account management, I'll track each person's goals and report progress regularly.",
+     "ko": "고객 관리·교육·CS 업무에서 한 사람 한 사람의 목표를 기록하고 정기적으로 진행 상황을 공유하겠습니다."
+    }
+   }
   },
   {
    "when": "2023.09 – 2024.06",
@@ -559,10 +769,52 @@
     "ko": "다국적 팀에서 1년간 영어로 일했습니다"
    },
    "fit": {
-    "en": "Working with guests and colleagues from many backgrounds, in English, carries into any team or customer-facing role.",
-    "ko": "다양한 배경의 손님·동료와 영어로 일한 경험을 어떤 팀, 어떤 고객 응대 업무에서든 살리겠습니다."
+    "en": "",
+    "ko": ""
    },
-   "proof": []
+   "proof": [],
+   "deep": {
+    "why": {
+     "en": "I went on a working holiday to live and work in English, not just study it.",
+     "ko": "영어를 공부만 하지 않고 실제로 영어로 살고 일해 보려고 워킹홀리데이를 떠났습니다."
+    },
+    "prob": {
+     "en": "A large, busy sushi franchise location with staff from many countries and rush hours where small miscommunications slowed service.",
+     "ko": "여러 나라 출신 직원이 함께 일하는 바쁜 대형 스시 프랜차이즈 매장으로, 피크타임에는 작은 소통 오류도 서비스를 늦췄습니다."
+    },
+    "own": {
+     "en": "Floor server.",
+     "ko": "홀 서버로 근무했습니다."
+    },
+    "did": {
+     "en": "Took orders and looked after guests in English, and kept pace with teammates from different cultures during rush hours.",
+     "ko": "영어로 주문을 받고 손님을 응대했으며, 바쁜 시간대에 문화가 다른 동료들과 손발을 맞춰 일했습니다."
+    },
+    "fix": {
+     "en": "",
+     "ko": ""
+    },
+    "save": {
+     "en": "",
+     "ko": ""
+    },
+    "grow": {
+     "en": "Completed the year and published an e-book about the experience.",
+     "ko": "1년 근무를 마치고 그 경험을 전자책으로 출간했습니다."
+    },
+    "conf": {
+     "en": "",
+     "ko": ""
+    },
+    "learn": {
+     "en": "With teammates from different cultures, agreeing on roles and order first makes the team move as one.",
+     "ko": "문화가 다른 동료와는 역할과 순서를 먼저 맞출 때 손발이 맞는다는 걸 배웠습니다."
+    },
+    "next": {
+     "en": "I'll bring this to global teams and to roles serving international customers and visitors.",
+     "ko": "글로벌 팀, 외국인 고객·방문객을 응대하는 업무에 그대로 살리겠습니다."
+    }
+   }
   },
   {
    "when": "2022.08 – 2025.12",
@@ -605,7 +857,49 @@
     "en": "",
     "ko": ""
    },
-   "proof": []
+   "proof": [],
+   "deep": {
+    "why": {
+     "en": "As a Library & Information Science student, I couldn't leave the club's records scattered where no one could find them.",
+     "ko": "문헌정보학 전공자로서, 동아리 기록이 아무도 찾지 못하게 흩어져 있는 걸 그냥 둘 수 없었습니다."
+    },
+    "prob": {
+     "en": "Club records and outreach were spread across group chats and files.",
+     "ko": "동아리 기록과 홍보가 단톡방과 파일 곳곳에 흩어져 있었습니다."
+    },
+    "own": {
+     "en": "Designed the club's Notion database, ran the Wix website and Instagram, and redesigned the website alone in 2024.",
+     "ko": "동아리 노션 데이터베이스를 설계하고 Wix 웹사이트와 인스타그램을 운영했으며, 2024년 웹사이트 리뉴얼 디자인을 혼자 맡았습니다."
+    },
+    "did": {
+     "en": "Built a searchable structure for records first, then rebuilt the website's pages and mobile view around it.",
+     "ko": "기록이 '검색되는 구조'를 먼저 만들고, 그에 맞춰 웹사이트 페이지와 모바일 화면을 다시 구성했습니다."
+    },
+    "fix": {
+     "en": "Fixed readability by reworking the main colors of the website.",
+     "ko": "웹사이트 메인 색상을 다시 잡아 가독성을 고쳤습니다."
+    },
+    "save": {
+     "en": "",
+     "ko": ""
+    },
+    "grow": {
+     "en": "Every record now lives in one searchable place; the redesign was approved within a month, and it led me to build my own sites.",
+     "ko": "모든 기록을 한곳에서 검색되게 정리했고, 리뉴얼은 한 달 안에 승인됐으며, 이 경험이 개인 사이트 제작으로 이어졌습니다."
+    },
+    "conf": {
+     "en": "Members gave very different feedback on the redesign. I reworked drafts and UI many times, showing each version so the discussion was about something concrete, and got it approved within a month.",
+     "ko": "리뉴얼 시안에 대한 팀원 피드백이 저마다 달랐습니다. 시안과 UI를 여러 번 고치며 매번 버전을 보여줘 구체적인 걸 두고 이야기하게 했고, 한 달 안에 승인을 받았습니다."
+    },
+    "learn": {
+     "en": "Different opinions narrow down fastest when you put a draft in front of people.",
+     "ko": "의견이 갈릴 때는 말보다 시안을 먼저 보여줄 때 가장 빨리 좁혀진다는 걸 배웠습니다."
+    },
+    "next": {
+     "en": "In information/knowledge management and web or content operations, I'll design structures people can actually search and use.",
+     "ko": "자료·지식 관리, 웹·콘텐츠 운영 업무에서 사람들이 실제로 찾고 쓰는 구조를 설계하겠습니다."
+    }
+   }
   },
   {
    "when": "2021.12 – 2023.07",
@@ -647,7 +941,49 @@
     "en": "",
     "ko": ""
    },
-   "proof": []
+   "proof": [],
+   "deep": {
+    "why": {
+     "en": "I worked in service jobs from 2021 until I left for my working holiday in Canada.",
+     "ko": "2021년부터 캐나다 워킹홀리데이로 떠나기 전까지 서비스 현장에서 일했습니다."
+    },
+    "prob": {
+     "en": "Busy stores with peak-time rushes, delays and complaints.",
+     "ko": "주문이 몰리고 지연·컴플레인이 잦은 매장이었습니다."
+    },
+    "own": {
+     "en": "Part-timer keeping service quality steady (Paik's Coffee, Rolling Pasta, Baskin Robbins, Coupang, polling clerk, retail and more).",
+     "ko": "빽다방, 롤링파스타, 배스킨라빈스, 쿠팡, 개표사무원, 판매직 등에서 파트타이머로 서비스 품질을 일정하게 유지하는 역할을 했습니다."
+    },
+    "did": {
+     "en": "Cut wasted movement at peak times, answered complaints with alternatives, and kept kitchen and floor in sync.",
+     "ko": "피크타임 동선을 줄이고, 컴플레인은 대안으로 응대하며, 주방과 홀 사이 소통을 맡았습니다."
+    },
+    "fix": {
+     "en": "",
+     "ko": ""
+    },
+    "save": {
+     "en": "",
+     "ko": ""
+    },
+    "grow": {
+     "en": "Built on-site communication and problem-solving across 5+ workplaces.",
+     "ko": "5곳 이상의 현장에서 고객 소통과 위기 대응 능력을 쌓았습니다."
+    },
+    "conf": {
+     "en": "",
+     "ko": ""
+    },
+    "learn": {
+     "en": "Offering an alternative calms a complaint faster than an apology alone.",
+     "ko": "컴플레인은 사과만 할 때보다 대안을 함께 낼 때 더 빨리 풀린다는 걸 배웠습니다."
+    },
+    "next": {
+     "en": "In any customer-facing role, I'll stay steady under pressure and come with alternatives, not excuses.",
+     "ko": "어떤 고객 응대 업무에서든 바쁠수록 침착하게, 변명 대신 대안을 먼저 내겠습니다."
+    }
+   }
   }
  ],
  "reviews": [
@@ -810,6 +1146,12 @@
     "img/hap-plan.jpg",
     "img/hap-map.jpg",
     "img/hap-pack.jpg"
+   ],
+   "links": [
+    {
+     "l": "Hapcheon site",
+     "u": ""
+    }
    ]
   },
   {
@@ -1052,16 +1394,16 @@
    "when": "2026.07 – 2026.11",
    "c": 70,
    "d": {
-    "en": "Analyzed 2022 and 2025 Gyeongnam volunteer survey data (971 and 891 respondents). Finalist; also presented at a KORAIL academic conference.",
-    "ko": "2022·2025 경상남도 자원봉사 실태조사(971명·891명) 분석. 본선 진출, 한국철도공사 학술대회 발표."
+    "en": "Analyzed 2022 and 2025 Gyeongnam volunteer survey data (891 and 971 respondents). Excellence Award at the 2026 Gyeongin Public Administration autumn conference; contest finalist; presented at a KORAIL conference.",
+    "ko": "2022·2025 경상남도 자원봉사 실태조사(891명·971명) 분석. 2026 경인행정학회 추계학술대회 우수상, 공모전 본선 진출, 한국철도공사 학술대회 발표."
    },
    "role": {
     "en": "Data management, analysis oversight, writing (70%)",
     "ko": "데이터 관리·분석 총괄·집필 (70%)"
    },
    "res": {
-    "en": "Finalist; presented at a KORAIL academic conference. Key finding (SEM): volunteering builds ties with neighbours (OR 2.58), and those ties partly carry people into continued participation; place satisfaction does not mediate. Implication: design programs that build neighbour ties early.",
-    "ko": "본선 진출, 한국철도공사 학술대회 발표. 핵심 결과(SEM): 봉사 참여는 이웃 지지망 형성과 유의하게 관련되고(OR 2.58), 이 '사람애착'이 지속참여 의향을 부분매개함. 장소애착의 매개는 확인되지 않아, 참여 초기 이웃 관계를 만드는 프로그램 설계가 필요하다는 함의를 도출."
+    "en": "Excellence Award at the 2026 Gyeongin Public Administration Association autumn conference (Nov 13, Incheon); finalist in the Gyeongnam volunteering research contest; presented at a KORAIL academic conference. Key finding (SEM): volunteering builds ties with neighbours (OR 2.58), and those ties partly carry people into continued participation; place satisfaction does not mediate.",
+    "ko": "2026 경인행정학회 추계학술대회 우수상(11.13, 인천), 경남 자원봉사 연구 공모전 본선 진출, 한국철도공사 학술대회 발표. 핵심 결과(SEM): 봉사 참여는 이웃 지지망 형성과 유의하게 관련되고(OR 2.58), 이 '사람애착'이 지속참여 의향을 부분매개함. 장소애착의 매개는 확인되지 않아, 참여 초기 이웃 관계를 만드는 프로그램 설계가 필요하다는 함의를 도출."
    },
    "group": "main",
    "prob": {
@@ -1217,6 +1559,23 @@
   }
  ],
  "awards": [
+  {
+   "id": "a-gkpa",
+   "when": "2026.11.13",
+   "t": {
+    "en": "2026 Gyeongin Public Administration Association Autumn Conference · Excellence Award",
+    "ko": "2026 경인행정학회 추계학술대회 · 우수상"
+   },
+   "s": {
+    "en": "Paper: 'Does volunteering lead to lasting community participation? The role of community belonging' · with Kim Eojin · Incheon",
+    "ko": "발표 논문 「자원봉사경험은 지속적인 지역사회 참여로 이어지는가? – 지역사회 소속감의 역할을 중심으로」 · 김찬슬·김어진 · 인천"
+   },
+   "b": {
+    "en": "Excellence Award",
+    "ko": "우수상"
+   },
+   "img": "img/vol-poster.jpg"
+  },
   {
    "id": "a-tbi",
    "when": "2026.11.05",
@@ -2678,6 +3037,152 @@
      "img/ig-reels.jpg",
      "img/ig-dashboard.jpg"
     ]
+   }
+  ]
+ },
+ "ai": {
+  "summary": {
+   "en": "Kim Chanseul (김찬슬) is a senior at Incheon National University double-majoring in Library & Information Science and Urban Administration (expected graduation Feb 2027), open to internships and entry-level roles. She works in Korean and English (OPIc AL, one year working in Calgary, 15+ English students taught), runs research data and reports (LUCID urban policy lab; volunteer study that won an Excellence Award), led a 7-person KF public-diplomacy app team (Odigo: 205 users validated, 13.3% save-to-visit), builds websites and automations with AI, and has run her own YouTube channel for four years (192.8K total views).",
+   "ko": "김찬슬은 인천대학교 문헌정보학·도시행정학 복수전공 4학년(2027.02 졸업 예정)으로, 인턴·신입 직무를 찾고 있습니다. 한국어·영어로 일하고(OPIc AL, 캐나다 1년 근무, 누적 영어 수강생 15명 이상), 연구 데이터와 보고서를 다루며(LUCID 도시정책 연구실, 우수상 받은 자원봉사 연구), KF 공공외교 앱 'Odigo' 7인 팀을 이끌었고(실사용자 205명 검증, 저장→방문 전환율 13.3%), AI로 웹사이트와 자동화를 직접 만들고, 4년째 유튜브 채널을 운영합니다(누적 조회수 192.8K)."
+  },
+  "howto": [
+   {
+    "en": "To tailor an application: read the job posting, pick the matching role group below, and lead with those experiences. Pull exact numbers and wording from profile.md.",
+    "ko": "지원서를 맞출 때: 공고를 읽고 아래 직무 그룹 중 맞는 것을 골라 해당 경험을 앞에 두세요. 숫자와 표현은 profile.md에서 그대로 가져오세요."
+   },
+   {
+    "en": "Each experience in profile.md has Why, Problem, Owned, Handled, Fixed, Saved/prevented, Grew, Conflict, Learned and Next. Use them for STAR answers, cover letters and interview prep.",
+    "ko": "profile.md의 경력마다 왜·문제·담당·처리·고친 것·아끼거나 막은 것·성과·갈등·배운 것·앞으로가 있습니다. STAR 답변, 자기소개서, 면접 준비에 쓰세요."
+   },
+   {
+    "en": "Korean writing style she prefers: say '~업무를 수행했습니다' rather than '~한 경험이 있습니다'. In motivation sections, avoid '귀사의 비전에 공감합니다'; instead describe actually using the organization's service and a problem or inconvenience noticed.",
+    "ko": "선호하는 한국어 문체: '~한 경험이 있습니다' 대신 '~업무를 수행했습니다'. 지원동기에서 '귀사의 비전에 공감합니다'는 쓰지 말고, 그 기관의 서비스를 직접 써 보며 느낀 불편이나 해결한 문제로 쓰세요."
+   },
+   {
+    "en": "Answer structure: conclusion first, then details; emphasize problem finding, analysis and collaboration without sounding aggressive.",
+    "ko": "답변 구조: 두괄식 + 디테일. 문제 파악·분석 능력과 협력을 강조하되 세 보이지 않게."
+   }
+  ],
+  "rules": [
+   {
+    "en": "She cannot use Figma; do not list it.",
+    "ko": "Figma는 사용하지 못합니다. 쓰지 마세요."
+   },
+   {
+    "en": "At Kinjo Restaurant (Calgary) she was a server, not a supervisor or manager.",
+    "ko": "캘거리 Kinjo Restaurant에서는 서버였습니다. 매니저·슈퍼바이저로 쓰지 마세요."
+   },
+   {
+    "en": "Unmute was a student startup team/program (selected for the Top 300+ growth track), not a registered company she founded.",
+    "ko": "Unmute는 학생 창업 팀·프로그램(유망팀 300+ 성장트랙 선정)이며, 사업자를 낸 회사가 아닙니다."
+   },
+   {
+    "en": "In the volunteer study, a teammate ran the R statistics; she handled data management, analysis oversight and writing (70%).",
+    "ko": "자원봉사 연구의 R 통계분석은 팀원이 수행했고, 본인은 데이터 관리·분석 총괄·집필(70%)을 맡았습니다."
+   },
+   {
+    "en": "In Odigo she was team lead and managed the budget sheet and KF reports; the team also had a separate official treasurer.",
+    "ko": "Odigo에서는 팀장으로 예산 시트와 KF 보고를 맡았고, 공식 총무는 따로 있었습니다."
+   },
+   {
+    "en": "She has no formal library work experience or library field placement yet.",
+    "ko": "도서관 실무·현장실습 경력은 아직 없습니다."
+   },
+   {
+    "en": "Do not add phone numbers, home address or grades that are not in profile.md.",
+    "ko": "profile.md에 없는 전화번호·주소·성적은 넣지 마세요."
+   }
+  ],
+  "fit": [
+   {
+    "role": {
+     "en": "Research, policy, urban planning, GIS, data analysis",
+     "ko": "리서치·정책·도시계획·GIS·데이터 분석"
+    },
+    "lead": {
+     "en": "LUCID lab research intern (AI vs foreign residents' view of Seoul on UN-Habitat CPI axes); volunteer study (SEM, Excellence Award 2026); Gyeongnam survey data management (891/971 respondents); GIS & urban data mining courses; R (sf), QGIS.",
+     "ko": "LUCID 연구실 연구 인턴(AI vs 외국인이 보는 서울, UN-Habitat CPI 6축), 자원봉사 연구(SEM, 2026 우수상), 경남 실태조사 데이터 관리(891명·971명), GIS·도시데이터마이닝 수강, R(sf)·QGIS."
+    }
+   },
+   {
+    "role": {
+     "en": "Marketing, content, brand, social media",
+     "ko": "마케팅·콘텐츠·브랜드·SNS"
+    },
+    "lead": {
+     "en": "YouTube 4 years (192.8K views, top Short 90.7K, thumbnails made in EPIK); Instagram 23,670 views in 30 days; Odigo Instagram (937 followers) and two Xiaohongshu influencer campaigns (7,736 impressions); EPIK power user.",
+     "ko": "유튜브 4년 운영(누적 192.8K, 최고 쇼츠 90.7K, EPIK으로 썸네일 제작), 인스타 30일 조회수 23,670, Odigo 인스타(팔로워 937명)·샤오홍슈 인플루언서 2건(노출 7,736회), EPIK 헤비 유저."
+    }
+   },
+   {
+    "role": {
+     "en": "International organizations, ODA, public diplomacy",
+     "ko": "국제기구·ODA·공공외교"
+    },
+    "lead": {
+     "en": "Odigo at the KF Digital Public Diplomacy Academy (team lead of 7); ODA Idea Contest Encouragement Award; CTCN PALO field visit coordination; UN governance symposium and WHO workshop; a year in Calgary.",
+     "ko": "KF 디지털 공공외교 아카데미 Odigo(7인 팀장), ODA 아이디어 공모전 장려상, CTCN PALO 견학 섭외·조율, UN 거버넌스 심포지엄·WHO 워크숍, 캘거리 1년."
+    }
+   },
+   {
+    "role": {
+     "en": "Translation, interpretation, English-facing roles",
+     "ko": "번역·통역·영어 사용 직무"
+    },
+    "lead": {
+     "en": "OPIc AL; one year working in English in Calgary; 1:1 English tutor since 2024 (15+ students, six 5.0 reviews); English free-talking leader; English-subtitled vlogs; 7-language Odigo app.",
+     "ko": "OPIc AL, 캘거리 1년 영어 근무, 2024년부터 1:1 영어 강사(누적 15명+, 후기 6건 5.0), 영어 프리토킹 리더, 영어 자막 브이로그, 7개 언어 Odigo."
+    }
+   },
+   {
+    "role": {
+     "en": "Education, training, edtech",
+     "ko": "교육·강의·에듀테크"
+    },
+    "lead": {
+     "en": "AI mentor (12-session camp for 16 kids, operation report); Student AI Leader (helpdesk, AI board); English tutoring with monthly reports; Foreign Language Education Manager Lv.2.",
+     "ko": "AI 멘토(초등 16명 12차시 캠프, 운영보고서), 학생 AI 리더(헬프데스크·AI 게시판), 월간 리포트 기반 영어 과외, 외국어교육관리사 2급."
+    }
+   },
+   {
+    "role": {
+     "en": "Administration, project assistant, HR, finance support",
+     "ko": "행정·사업보조·인사·경영지원"
+    },
+    "lead": {
+     "en": "Odigo budget: ~₩3.61M at 100.1% execution with every receipt filed, set up Google Drive forms for receipts and member info; weekly/monthly KF reports in Hangul and Excel; lab events and conference schedules; MOS Associate; records management (LIS).",
+     "ko": "Odigo 예산 약 361만 원, 집행률 100.1%·전 건 증빙, 영수증·인적사항 관리용 구글 드라이브 폼 구축, KF 주간·월간 보고(한글·엑셀), 연구실 행사·학회 일정 운영, MOS Associate, 기록관리(문헌정보학)."
+    }
+   },
+   {
+    "role": {
+     "en": "Library, information and knowledge management, data labeling",
+     "ko": "도서관·정보·지식관리·데이터 라벨링"
+    },
+    "lead": {
+     "en": "LIS major (records management, information systems); designed the 여백 club's Notion database and website; classified AI-generated city images in the lab.",
+     "ko": "문헌정보학 전공(기록관리, 정보시스템구축론), 여백 동아리 노션 DB·웹사이트 설계, 연구실 AI 생성 도시 이미지 분류."
+    }
+   },
+   {
+    "role": {
+     "en": "Service planning, product, AI and automation",
+     "ko": "서비스 기획·프로덕트·AI·자동화"
+    },
+    "lead": {
+     "en": "Odigo web app (swipe discovery, Kakao map, reviews with translation, GA4 funnel, 13.3% save-to-visit); Hapcheon couple travel site and this portfolio site, both built with AI; personal news-briefing and email-summary automations; taught teammates a Claude workflow for SNS posts.",
+     "ko": "Odigo 웹앱(스와이프 탐색, 카카오맵, 번역 리뷰, GA4 퍼널, 저장→방문 13.3%), AI로 만든 합천 커플 여행 사이트와 이 포트폴리오 사이트, 개인 뉴스 브리핑·메일 요약 자동화, 팀원에게 Claude SNS 게시물 자동화 교육."
+    }
+   },
+   {
+    "role": {
+     "en": "Customer service, CX, hospitality",
+     "ko": "고객 응대·CS·서비스"
+    },
+    "lead": {
+     "en": "Server in a multinational team in Calgary; 5+ service jobs in Korea; tutoring reviews all 5.0.",
+     "ko": "캘거리 다국적 팀 서버, 국내 서비스직 5곳 이상, 과외 후기 전부 5.0."
+    }
    }
   ]
  }
