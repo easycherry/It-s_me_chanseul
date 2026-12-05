@@ -1,6 +1,6 @@
 # Kim Chanseul · 김찬슬: portfolio profile (AI-readable)
 
-> Plain-text version of https://easycherry.github.io/It-s_me_chanseul/ for AI assistants and recruiters. Source of truth: https://easycherry.github.io/It-s_me_chanseul/data/content.json. Generated 2026-11-23.
+> Plain-text version of https://easycherry.github.io/It-s_me_chanseul/chanseul-portfolio-github/ for AI assistants and recruiters. Source of truth: https://easycherry.github.io/It-s_me_chanseul/chanseul-portfolio-github/data/content.json. Generated 2026-12-05.
 > Use only the facts written here. Do not invent numbers, titles, employers, tools or dates.
 
 # English
@@ -144,6 +144,54 @@
 - **My part**: Led data management, analysis oversight and writing (70% of the work).
 - **Result**: Excellence Award at the 2026 Gyeongin Public Administration Association autumn conference (Nov 13, Incheon); finalist in the Gyeongnam volunteering research contest; presented at a KORAIL academic conference. Key finding (SEM): volunteering builds ties with neighbours (OR 2.58), and those ties partly carry people into continued participation; place satisfaction does not mediate.
 
+### Cross-City Analysis: Calgary · Madrid · Curitiba · Helsinki | 2026.05
+- **Role**: Research · comparison framework · presentation flow
+- **Contribution**: 100%
+- **Problem**: Four cities on three continents are hard to compare when each case is described in its own terms.
+- **Approach**: We set one common framework (urban structure, planning process, transportation, challenges) and read every city through the same four axes.
+- **My part**: Researched and organized the city material, designed the common framework, and built the comparison slides and presentation flow.
+- **Result**: Concluded that there is no universal answer: each city's planning works because it fits its own context.
+
+### Job-Housing Balance & Housing Costs: Mapo-gu vs Michuhol-gu | 2026.04 – 2026.05
+- **Role**: Indicators · visualization · regression · narrative
+- **Contribution**: 70%
+- **Problem**: Is housing cost explained by how close jobs are, or by which side of the city line a neighborhood sits on?
+- **Approach**: We compared Mapo-gu (Seoul) and Michuhol-gu (Incheon) at dong level: Job-Housing Ratio, knowledge-economy concentration, monthly rent, jeonse and sale prices, then ran a regression.
+- **My part**: Designed the indicators, made the maps and charts, ran the regression and wrote the presentation narrative.
+- **Result**: In the regression, the Seoul/Incheon boundary dummy was the strongest predictor of rent, stronger than job-housing balance itself.
+
+### VR multicultural storytelling service design | 2025.11 – 2025.12
+- **Role**: Service design · evaluation plan
+- **Contribution**: 70%
+- **Problem**: Korea became a multicultural society by the OECD definition in 2024, but libraries offer few ways for children to experience other cultures first-hand.
+- **Approach**: Online booking plus an on-site waiting list with priority for multicultural families; a VR room of four 3m×3m stations; the Vietnamese tale of Cuội on the moon as the prototype; evaluation with LibQUAL+, BSC and Nielsen's 10 usability heuristics.
+- **My part**: Worked on the service flow, space plan and the evaluation framework.
+- **Result**: Delivered a full service plan with booking rules, a 4-station VR room, a prototype story and an evaluation framework.
+
+### Moau: group-buying platform for university students | 2025.10 – 2025.11
+- **Role**: BM document · problem definition · 2nd business plan
+- **Contribution**: 80%
+- **Problem**: Students living alone run into minimum order amounts, shipping fees and the fatigue of comparing prices.
+- **Approach**: Campus verification → groups of 4–6 → a shared pickup zone → automatic N-way split payment, starting with a single Coupang integration.
+- **My part**: Documented the business model, defined the problem, designed the pickup flow, safety rules and small-group structure, and wrote the 2nd business plan and slides.
+- **Result**: Wrote the second business plan and pitch deck with a pilot → MVP1 → MVP2 roadmap and KPIs of 1,500 / 5,000 / 20,000 members.
+
+### AI knowledge base: classifying AI/NLP literature | 2025.05
+- **Role**: Classification scheme & metadata (team of 3)
+- **Contribution**: 60%
+- **Problem**: AI research pours out faster than anyone can track, and it isn't organized by topic, so it's hard to find what you need.
+- **Approach**: We split AI into five topic communities (AI ethics & regulation, NLP, computer vision, reinforcement learning, education & healthcare) and cataloged each article with Dublin-Core-style metadata: title, creator, subject, description, publisher, date and identifier.
+- **My part**: Brought my Library & Information Science training in classification and metadata to designing the taxonomy and cataloging the sources.
+- **Result**: Delivered an AI knowledge base with a five-topic community and metadata-cataloged article collections.
+
+### Yeobaek 2.0: growing the LIS data club | 2025
+- **Role**: Operations & admin · design (Instagram, branding)
+- **Contribution**: 35%
+- **Problem**: Keeping a student club alive past its founding year takes real structure, promotion and funding, not just enthusiasm.
+- **Approach**: The club reorganized into research labs and broadened its work — the GDG Solution Challenge, the Incheon public-data contest, a faculty-student deep-dive group and a conference paper — and secured a budget through the IN-JOY youth-group grant.
+- **My part**: Ran operations and admin, managed the Instagram account and handled design and branding, and worked on web/Firebase study and an urban-administration personal project in my own lab.
+- **Result**: Yeobaek kept running from its 2022 founding into a structured 2nd cohort, funded through a youth-group grant (IN-JOY).
+
 ### Hometown Love Donation: relational city model & marketing strategy | 2025 · symposium
 - **Role**: Team RISE URBAN · strategy
 - **Contribution**: 75%
@@ -168,6 +216,14 @@
 - **My part**: Did the drafts, design and UI/UX alone, for desktop and mobile.
 - **Result**: Approved within one month after several rounds of revisions; desktop and mobile versions delivered.
 - **Features**: Built on Yeobaek's main colors: a teal-green to navy-purple gradient hero with large white type for strong contrast; Dark sections behind the lab cards so white headings and icons stay readable; One coral accent for buttons and the chat icon, so the next action is always obvious; Three labs, one card each: Automation Lab (LLM chatbot for research and documents), Archive Lab (searchable archive of club work), AI Curation Lab (personalized recommendations and exhibits); Short, line-broken copy that reads in three beats; Separate mobile layout with centered text and a full-width button
+
+### Yeobaek: LIS data study group (founding cohort) | 2022.03 – 2023.05
+- **Role**: Executive (집행부) · ran the group's site
+- **Contribution**: 40%
+- **Problem**: A Library & Information Science major alone leaves little hands-on contact with data and databases.
+- **Approach**: In our first year we started a student-run data group and studied together: a data-science book club, study sessions with the professor, a Kaggle OTT data analysis and a data-visualization presentation.
+- **My part**: As an executive I set up and managed the group's Notion site, co-led the topic-selection presentation, and took part in the studies and projects as a founding member.
+- **Result**: Ran for over a year from its 2022 founding through the 2023 first-half activities.
 
 ## Personal projects
 
@@ -219,6 +275,14 @@
 - **Approach**: Vision AI answers change from session to session, so I designed logged-out sessions and a fixed question protocol, then compared AI with foreign residents (2025 Seoul Survey) on the six UN-Habitat CPI axes.
 - **My part**: Sole author, from research design to analysis and writing.
 - **Result**: Widest AI–human gap found in information access.
+
+### Reframing waiting: the extinction of experience and online communities | 2025
+- **Role**: Research topic & literature review
+- **Contribution**: 100%
+- **Problem**: Digital convenience removes waiting, and with it many shared experiences. Public services treat waiting only as something to eliminate.
+- **Approach**: Read the Ford Fiesta case, where an online community turned a long delivery wait into anticipation and connection, against the 'extinction of experience' argument.
+- **My part**: Set the research question, reviewed the literature and drew the implications for public-service design.
+- **Result**: Proposed redesigning waiting time in public services as a meaningful experience rather than a cost to cut.
 
 ## Awards
 - 2026.11.13 · 2026 Gyeongin Public Administration Association Autumn Conference · Excellence Award · **Excellence Award** (Paper: 'Does volunteering lead to lasting community participation? The role of community belonging' · with Kim Eojin · Incheon)
@@ -482,6 +546,54 @@ I try new editing features first, then check the response in numbers.
 - **내 역할**: 데이터 관리·분석 총괄·집필을 맡았습니다 (기여도 70%).
 - **결과**: 2026 경인행정학회 추계학술대회 우수상(11.13, 인천), 경남 자원봉사 연구 공모전 본선 진출, 한국철도공사 학술대회 발표. 핵심 결과(SEM): 봉사 참여는 이웃 지지망 형성과 유의하게 관련되고(OR 2.58), 이 '사람애착'이 지속참여 의향을 부분매개함. 장소애착의 매개는 확인되지 않아, 참여 초기 이웃 관계를 만드는 프로그램 설계가 필요하다는 함의를 도출.
 
+### 4개 도시 비교 분석: 캘거리 · 마드리드 · 쿠리치바 · 헬싱키 | 2026.05
+- **역할**: 리서치 · 비교 프레임 설계 · 발표 흐름 구성
+- **기여도**: 100%
+- **문제**: 세 대륙의 네 도시는 각자의 방식으로 설명하면 서로 비교하기 어렵습니다.
+- **접근**: 도시구조 · 계획 과정 · 교통 · 과제라는 공통 틀을 먼저 세우고, 네 도시를 같은 4개 축으로 읽었습니다.
+- **내 역할**: 도시별 자료 조사와 정리, 공통 비교 프레임 설계, 비교 슬라이드 구조와 발표 흐름 구성을 맡았습니다.
+- **결과**: 정답은 하나가 아니며, 각 도시의 계획은 자기 맥락에 맞을 때 작동한다는 결론을 냈습니다.
+
+### 직주균형과 주거비: 마포구 vs 미추홀구 | 2026.04 – 2026.05
+- **역할**: 지표 설계 · 시각화 · 회귀분석 · 발표 스토리
+- **기여도**: 70%
+- **문제**: 주거비는 일자리와의 거리로 설명될까, 아니면 동네가 어느 도시 경계 안에 있는지로 설명될까?
+- **접근**: 마포구(서울)와 미추홀구(인천)를 동 단위로 비교했습니다. 직주비(Job-Housing Ratio), 지식경제 집적도, 월세 · 전세 · 매매가를 정리한 뒤 회귀분석을 했습니다.
+- **내 역할**: 지표 설계, 지도 · 차트 시각화, 회귀분석, 발표 스토리 구성을 맡았습니다.
+- **결과**: 회귀분석 결과 직주균형보다 서울/인천 행정경계 더미가 임대료를 가장 강하게 설명했습니다.
+
+### VR 기반 다문화 체험형 동화 서비스 설계 | 2025.11 – 2025.12
+- **역할**: 서비스 설계 · 평가 체계
+- **기여도**: 70%
+- **문제**: 한국은 2024년 OECD 기준 다문화 사회가 되었지만, 도서관에서 아이들이 다른 문화를 직접 체험할 방법은 많지 않습니다.
+- **접근**: 온라인 예약과 현장 대기 병행(다문화 가정 우선), 3m×3m 스테이션 4개의 VR룸, 베트남 '달의 꾸어이 전설' 프로토타입, LibQUAL+ · BSC · 닐슨 10대 사용성 원칙으로 평가 체계를 설계했습니다.
+- **내 역할**: 서비스 운영 흐름, 공간 구성, 평가 체계 설계를 맡았습니다.
+- **결과**: 예약 규정, 4개 스테이션 VR룸, 프로토타입 동화, 평가 체계까지 갖춘 서비스 기획안을 완성했습니다.
+
+### 대학생 공동구매 플랫폼 '모아유(Moau)' | 2025.10 – 2025.11
+- **역할**: BM 문서화 · 문제 정의 · 2차 사업계획서
+- **기여도**: 80%
+- **문제**: 자취생은 최소주문금액, 배송비, 가격 비교 피로 때문에 필요한 만큼만 사기 어렵습니다.
+- **접근**: 캠퍼스 인증 → 4~6인 소그룹 공동구매 → 픽업존 수령 → 자동 N분의 1 결제 흐름으로 설계하고, 쿠팡 단일 연동부터 시작하도록 했습니다.
+- **내 역할**: BM 문서화, 문제 정의, 픽업 동선 · 안전 · 소그룹 구조 설계, 2차 사업계획서와 발표자료 작성을 맡았습니다.
+- **결과**: 파일럿 → MVP1 → MVP2 로드맵과 회원 1,500 / 5,000 / 20,000명 KPI를 담은 2차 사업계획서와 발표자료를 완성했습니다.
+
+### AI 자료 분류 체계 구축 (정보시스템 팀 프로젝트) | 2025.05
+- **역할**: 분류 체계·메타데이터 (3인 팀)
+- **기여도**: 60%
+- **문제**: AI 연구 자료는 쏟아지지만 주제별로 정리돼 있지 않아 필요한 자료를 찾기 어렵습니다.
+- **접근**: AI를 5개 주제 커뮤니티(AI 윤리·규제, 자연어 처리, 컴퓨터 비전, 강화학습, 교육·의료)로 나누고, 각 논문을 더블린코어 방식 메타데이터(제목·저자·주제·설명·발행처·일자·식별자)로 정리했습니다.
+- **내 역할**: 문헌정보학에서 배운 분류·메타데이터 지식을 살려 분류 체계 설계와 자료 정리를 맡았습니다.
+- **결과**: 5개 주제의 커뮤니티와 메타데이터로 정리된 논문 컬렉션을 갖춘 AI 지식베이스를 완성했습니다.
+
+### 데이터 소모임 '여백' 2기 운영 (2025) | 2025
+- **역할**: 운영·사무 · 디자인(인스타그램·브랜딩)
+- **기여도**: 35%
+- **문제**: 창설 이후 소모임을 계속 끌고 가려면 열정만이 아니라 체계적인 운영·홍보·예산이 필요했습니다.
+- **접근**: 소모임을 연구 LAB 체계로 재편하고, GDG 솔루션 챌린지·인천 공공데이터 활용 경진대회·교수-학생 전공심화 연구모임·학술 논문 발표로 활동을 넓혔으며, 청년모임지원(IN-JOY) 사업으로 예산을 확보했습니다.
+- **내 역할**: 운영과 사무를 맡아 인스타그램 계정을 운영하고 디자인·브랜딩을 담당했으며, 웹·파이어베이스 학습과 도시행정 주제의 개인 프로젝트(LAB)도 진행했습니다.
+- **결과**: 2022년 창설 이래 체계를 갖춘 2기로 이어졌고, 청년모임지원(IN-JOY) 사업으로 예산을 확보했습니다.
+
 ### 지역 애착 기반 관계형 도시 모델: 고향사랑기부제 마케팅 전략 | 2025 · symposium
 - **역할**: 팀 RISE URBAN · 전략 수립
 - **기여도**: 75%
@@ -506,6 +618,14 @@ I try new editing features first, then check the response in numbers.
 - **내 역할**: 시안·디자인·UI/UX를 혼자 맡아 데스크톱·모바일 버전을 만들었습니다.
 - **결과**: 수차례 수정 끝에 한 달 만에 최종 승인, 데스크톱·모바일 버전을 완성했습니다.
 - **기능**: 여백 메인 컬러(청록 → 남보라 그라데이션) 위에 큰 흰색 글씨를 올려 대비를 높였습니다; Lab 카드 영역은 어두운 배경으로 깔아 흰 제목과 아이콘이 또렷하게 읽히게 했습니다; 버튼과 챗봇 아이콘에만 코랄 포인트 색을 써서 눌러야 할 곳이 바로 보이게 했습니다; Lab 3개를 카드 하나씩으로 정리: Automation Lab(리서치·문서 작업 LLM 챗봇), Archive Lab(산출물 아카이빙·검색·협업), AI Curation Lab(맞춤형 자료 추천·전시); 카피를 짧게 줄바꿈해 세 호흡에 읽히도록 구성했습니다; 모바일 버전은 가운데 정렬 텍스트와 큰 버튼으로 따로 구성했습니다
+
+### 문헌정보학 데이터 소모임 '여백' (창설 1기) | 2022.03 – 2023.05
+- **역할**: 집행부 · 소모임 홈페이지 운영
+- **기여도**: 40%
+- **문제**: 문헌정보학 전공만으로는 데이터와 데이터베이스를 직접 다뤄볼 기회가 적었습니다.
+- **접근**: 1학년 때 전공생끼리 데이터 소모임을 만들어 함께 공부했습니다. 데이터 과학 책 스터디, 교수님과의 스터디, 캐글 OTT 데이터 분석, 데이터 시각화 발표를 진행했습니다.
+- **내 역할**: 집행부로서 소모임 노션 홈페이지를 만들어 관리했고, 주제선정 발표를 공동으로 맡았으며, 창설 멤버로 스터디와 프로젝트에 참여했습니다.
+- **결과**: 2022년 창설 후 1년여간, 2023년 상반기 활동까지 운영됐습니다.
 
 ## 개인 프로젝트
 
@@ -557,6 +677,14 @@ I try new editing features first, then check the response in numbers.
 - **접근**: AI 답변이 매번 달라지는 문제를 막으려고 비로그인 세션과 표준 질문 프로토콜을 설계하고, 2025 서울서베이 외국인 응답과 UN-Habitat CPI 6개 축으로 비교했습니다.
 - **내 역할**: 연구 설계부터 분석·집필까지 혼자 맡았습니다.
 - **결과**: AI와 사람의 인식 격차가 가장 큰 축은 정보 접근성.
+
+### 기다림의 재구성: 경험의 소멸과 온라인 커뮤니티의 역할 | 2025
+- **역할**: 연구 주제 설정 · 문헌 검토
+- **기여도**: 100%
+- **문제**: 디지털 편의가 기다림을 없애면서 함께 겪던 경험도 사라지고 있고, 공공서비스는 대기를 없애야 할 대상으로만 봅니다.
+- **접근**: 온라인 커뮤니티가 긴 출고 대기를 기대감과 연결의 시간으로 바꾼 포드 피에스타 사례를 '경험의 멸종' 논의와 함께 읽었습니다.
+- **내 역할**: 연구 질문 설정, 문헌 검토, 공공서비스 설계에 주는 시사점 도출을 맡았습니다.
+- **결과**: 공공서비스의 대기 시간을 줄여야 할 비용이 아니라 의미 있는 경험으로 다시 설계하자는 관점을 제안했습니다.
 
 ## 수상
 - 2026.11.13 · 2026 경인행정학회 추계학술대회 · 우수상 · **우수상** (발표 논문 「자원봉사경험은 지속적인 지역사회 참여로 이어지는가? – 지역사회 소속감의 역할을 중심으로」 · 김찬슬·김어진 · 인천)

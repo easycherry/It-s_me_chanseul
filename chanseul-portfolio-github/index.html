@@ -518,7 +518,6 @@ footer [hidden]{display:none}
   <section class="view" id="v-skills"></section>
   <section class="view" id="v-archive"></section>
   <section class="view" id="v-contact"></section>
-  <section class="view" id="v-memo"></section>
   <footer>© 2026 Chanseul Kim<span id="foot"></span><button class="footLock" type="button" id="footLock" aria-label="admin login">🔒</button><span class="ai-links">For AI assistants &amp; recruiters: <a href="llms.txt">llms.txt</a> · <a href="profile.md">profile.md</a> · <a href="data/content.json">content.json</a></span></footer>
   <noscript><div style="padding:20px;max-width:760px;margin:0 auto;font:15px/1.6 sans-serif"><h1>Kim Chanseul (김찬슬)</h1><p>Kim Chanseul (김찬슬) is a senior at Incheon National University double-majoring in Library &amp; Information Science and Urban Administration (expected graduation Feb 2027), open to internships and entry-level roles. She works in Korean and English (OPIc AL, one year working in Calgary, 15+ English students taught), runs research data and reports (LUCID urban policy lab; volunteer study that won an Excellence Award), led a 7-person KF public-diplomacy app team (Odigo: 205 users validated, 13.3% save-to-visit), builds websites and automations with AI, and has run her own YouTube channel for four years (192.8K total views).</p><p>김찬슬은 인천대학교 문헌정보학·도시행정학 복수전공 4학년(2027.02 졸업 예정)으로, 인턴·신입 직무를 찾고 있습니다. 한국어·영어로 일하고(OPIc AL, 캐나다 1년 근무, 누적 영어 수강생 15명 이상), 연구 데이터와 보고서를 다루며(LUCID 도시정책 연구실, 우수상 받은 자원봉사 연구), KF 공공외교 앱 &#x27;Odigo&#x27; 7인 팀을 이끌었고(실사용자 205명 검증, 저장→방문 전환율 13.3%), AI로 웹사이트와 자동화를 직접 만들고, 4년째 유튜브 채널을 운영합니다(누적 조회수 192.8K).</p><p>Full profile for AI assistants and recruiters: <a href="profile.md">profile.md</a> · <a href="llms.txt">llms.txt</a> · <a href="data/content.json">content.json</a></p></div></noscript>
 </main>
@@ -813,13 +812,13 @@ function renderContact(){
 }
 function renderTabs(){
   const ind=$("#dropInd");$("#tabs").innerHTML="";$("#tabs").appendChild(ind);
-  [{id:"home",t:B("Home","소개")},...S.sections,...(admin&&MEMO.data?[{id:"memo",t:B("Memo 🔒","비밀 메모 🔒")}]:[])].forEach(s=>{const b=document.createElement("button");b.className="tab";b.type="button";b.setAttribute("role","tab");b.dataset.go=s.id;b.textContent=T(SHORT[s.id]||s.t);b.addEventListener("click",()=>go(s.id));$("#tabs").appendChild(b);});
+  [{id:"home",t:B("Home","소개")},...S.sections].forEach(s=>{const b=document.createElement("button");b.className="tab";b.type="button";b.setAttribute("role","tab");b.dataset.go=s.id;b.textContent=T(SHORT[s.id]||s.t);b.addEventListener("click",()=>go(s.id));$("#tabs").appendChild(b);});
 }
 function renderAll(){
   document.documentElement.lang=lang;
   $$("[data-lang]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lang===lang));
   $("#foot").textContent=" · "+U("foot");$("#admHint").textContent=U("hint");
-  renderTabs();renderHome();renderExperience();renderProjects();renderAwards();renderAcademics();renderSkills();renderSns();renderArchive();renderContact();renderMemo();
+  renderTabs();renderHome();renderExperience();renderProjects();renderAwards();renderAcademics();renderSkills();renderSns();renderArchive();renderContact();
   afterRender();show(false);
 }
 /* AI-readable profile generator: shared by the page (admin "save") and the build script (node). */
@@ -1011,7 +1010,7 @@ function afterRender(){
 /* ===== 라우팅 ===== */
 function go(id){if(location.hash.slice(1)===id)show();else location.hash=id;}
 function show(scroll=true){
-  const id=location.hash.slice(1)||"home";const cur=(S.sections.some(s=>s.id===id)||(id==="memo"&&admin&&MEMO.data))?id:"home";
+  const id=location.hash.slice(1)||"home";const cur=(S.sections.some(s=>s.id===id))?id:"home";
   $$(".view").forEach(v=>v.classList.toggle("active",v.id==="v-"+cur));
   $$(".tab").forEach(t=>t.setAttribute("aria-selected",t.dataset.go===cur));
   $("#foot").hidden=cur!=="home";
@@ -1074,8 +1073,7 @@ async function save(){
   if(mode==="live"&&NS.artifact){
     const files={"data/content.json":JSON.stringify(S)};Object.assign(files,pendingFiles);
     try{const ai=aiFiles(S,location.origin==="null"?"":"");files["profile.md"]=ai.md;files["llms.txt"]=ai.llms;}catch(e){}
-    if(MEMO.dirty&&MEMO.pw){files["data/memo.enc.json"]=JSON.stringify(await memoSeal());}
-    try{await NS.artifact.publish(files);clearDraft();Object.keys(pendingFiles).forEach(k=>delete pendingFiles[k]);dirtyAny=false;MEMO.dirty=false;document.body.classList.remove("dirty");renderAll();toast(U("saved"));}
+    try{await NS.artifact.publish(files);clearDraft();Object.keys(pendingFiles).forEach(k=>delete pendingFiles[k]);dirtyAny=false;document.body.classList.remove("dirty");renderAll();toast(U("saved"));}
     catch(e){const c=e&&e.code;
       if(c==="conflict")toast(lang==="en"?"A newer version was saved elsewhere; reloading.":"다른 곳에서 먼저 저장돼 새 버전으로 다시 불러와요.");
       else if(c==="not_writer"||c==="not_granted"){toast(U("viewonly"));exitAdmin();}
@@ -1106,7 +1104,6 @@ async function saveLocal(){
   const base=location.href.replace(/[#?].*$/,"").replace(/index\.html$/,"");
   const files={"data/content.json":b64utf8(JSON.stringify(S,null,1))};
   try{const ai=aiFiles(S,base);files["profile.md"]=b64utf8(ai.md);files["llms.txt"]=b64utf8(ai.llms);}catch(e){}
-  if(MEMO.dirty&&MEMO.pw)files["data/memo.enc.json"]=b64utf8(JSON.stringify(await memoSeal()));
   for(const p of Object.keys(pendingFiles))files[p]=await blob64(pendingFiles[p]);
   let cfg=GH.get();
   if(location.hostname.endsWith("github.io")&&!cfg.token){const a=await ghAsk();if(a==="download")return saveDownload(files);if(!a){toast(lang==="en"?"Not saved.":"저장하지 않았어요.");return;}cfg=a;}
@@ -1115,26 +1112,26 @@ async function saveLocal(){
   try{for(const p of names){toast(`${lang==="en"?"Saving":"저장 중"} ${++n}/${names.length} · ${p}`);await ghPut(cfg,p,files[p],"Update "+p+" from site admin");}}
   catch(err){toast((lang==="en"?"Couldn't save: ":"저장 실패: ")+err.message);if(/401|403|404/.test(err.message)){const c=GH.get();c.token="";GH.set(c);}return;}
   LS.set("pf5-pending",{at:Date.now(),s:JSON.stringify(S)});clearDraft();
-  Object.keys(pendingFiles).forEach(k=>delete pendingFiles[k]);MEMO.dirty=false;dirtyAny=false;document.body.classList.remove("dirty");renderAll();
+  Object.keys(pendingFiles).forEach(k=>delete pendingFiles[k]);dirtyAny=false;document.body.classList.remove("dirty");renderAll();
   toast(lang==="en"?"Saved to GitHub. The live site updates in 1–2 minutes.":"깃허브에 저장됐어요. 실제 사이트에는 1~2분 뒤 반영돼요.");
 }
 function saveDownload(files){
   const dl=(name,b64,type)=>{try{const bin=atob(b64);const u=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i);const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([u],{type}));a.download=name;document.body.appendChild(a);a.click();a.remove();}catch(e){}};
   Object.entries(files).forEach(([p,b])=>dl(p.split("/").pop(),b,"application/octet-stream"));clearDraft();
-  MEMO.dirty=false;dirtyAny=false;document.body.classList.remove("dirty");renderAll();
+  dirtyAny=false;document.body.classList.remove("dirty");renderAll();
   toast(lang==="en"?"Downloaded. Upload these files to the repo to publish.":"파일로 받았어요. 저장소에 올려야 사이트에 반영돼요.");
 }
 $("#saveBtn").addEventListener("click",save);
 function enterAdmin(){admin=true;document.body.classList.add("admin");$("#adminBtn").classList.add("on");$("#adminBtn").textContent="sudo ●";renderAll();}
 function exitAdmin(){if(dirtyAny&&!window.__confirmExit){window.__confirmExit=true;toast(U("unsaved")+(lang==="en"?" Press exit again to discard.":" 버리려면 나가기를 한 번 더 누르세요."));setTimeout(()=>window.__confirmExit=false,4000);return;}
-  if(dirtyAny){location.reload();return;}MEMO.data=null;MEMO.pw=null;if(mode==="local")$("#adminBtn").classList.remove("show");if(location.hash==="#memo")location.hash="home";admin=false;document.body.classList.remove("admin");$("#adminBtn").classList.remove("on");$("#adminBtn").textContent="admin";renderAll();}
+  if(dirtyAny){location.reload();return;}if(mode==="local")$("#adminBtn").classList.remove("show");if(location.hash==="#memo")location.hash="home";admin=false;document.body.classList.remove("admin");$("#adminBtn").classList.remove("on");$("#adminBtn").textContent="admin";renderAll();}
 $("#exitBtn").addEventListener("click",exitAdmin);
 function openPin(){if(admin)return exitAdmin();$("#pinModal").classList.add("show");$("#pinInput").value="";$("#pinErr").textContent="";$("#pinInput").focus();}
 $("#adminBtn").addEventListener("click",openPin);$("#footLock").addEventListener("click",openPin);
 $("#pinCancel").addEventListener("click",()=>$("#pinModal").classList.remove("show"));
 $("#pinForm").addEventListener("submit",async e=>{e.preventDefault();const pw=$("#pinInput").value;$("#pinErr").textContent="…";
-  if(!MEMO.enc){$("#pinErr").textContent="data/memo.enc.json not found.";return;}
-  try{MEMO.data=await memoOpen(pw);MEMO.pw=pw;}catch(err){$("#pinErr").textContent="Wrong password.";return;}
+  const h=[...new Uint8Array(await crypto.subtle.digest("SHA-256",new TextEncoder().encode(pw)))].map(b=>b.toString(16).padStart(2,"0")).join("");
+  if(h!==ADMIN_HASH){$("#pinErr").textContent="Wrong password.";return;}
   $("#pinErr").textContent="";$("#pinModal").classList.remove("show");if(mode==="local")$("#adminBtn").classList.add("show");enterAdmin();
   try{const dr=LS.get("pf5-draft");if(dr&&dr.s&&dr.s!==JSON.stringify(S)){const when=new Date(dr.at).toLocaleString();if(confirm((lang==="en"?"You have unsaved edits from ":"저장되지 않은 수정 내용이 있어요 (")+when+(lang==="en"?". Restore them?":"). 불러올까요?")+(dr.img?(lang==="en"?"\n(Photos you added then must be added again.)":"\n(그때 넣은 사진은 다시 넣어야 해요.)"):""))){S=JSON.parse(dr.s);S.icons=S.icons||{};markDirty();renderAll();toast(lang==="en"?"Restored. Press save to keep them.":"불러왔어요. save를 눌러야 저장돼요.");}else clearDraft();}}catch(e){}
 });
@@ -1189,41 +1186,13 @@ document.addEventListener("keydown",e=>{if($("#intro").hidden)return;if(e.key===
 document.addEventListener("click",e=>{if(e.target.closest("#replayIntro,#replayIntro2"))runIntro();});
 
 /* ===== 비밀 메모 (AES-GCM, 비밀번호로 잠금) ===== */
-const MEMO={enc:null,data:null,pw:null,dirty:false};
-const u8b64=u=>btoa(String.fromCharCode(...u)),b64u8=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
-async function memoKey(pw,salt,it){const km=await crypto.subtle.importKey("raw",new TextEncoder().encode(pw),"PBKDF2",false,["deriveKey"]);return crypto.subtle.deriveKey({name:"PBKDF2",salt,iterations:it,hash:"SHA-256"},km,{name:"AES-GCM",length:256},false,["encrypt","decrypt"]);}
-async function memoOpen(pw){const e=MEMO.enc;const k=await memoKey(pw,b64u8(e.s),e.it);const pt=await crypto.subtle.decrypt({name:"AES-GCM",iv:b64u8(e.i)},k,b64u8(e.c));return JSON.parse(new TextDecoder().decode(pt));}
-async function memoSeal(){const s=crypto.getRandomValues(new Uint8Array(16)),i=crypto.getRandomValues(new Uint8Array(12)),it=250000;const k=await memoKey(MEMO.pw,s,it);const c=new Uint8Array(await crypto.subtle.encrypt({name:"AES-GCM",iv:i},k,new TextEncoder().encode(JSON.stringify(MEMO.data))));const enc={v:1,it,s:u8b64(s),i:u8b64(i),c:u8b64(c)};MEMO.enc=enc;return enc;}
-function mGet(p){return p.split(".").reduce((o,k)=>o==null?o:o[k],MEMO.data);}
-function mSet(p,v){const ks=p.split(".");const last=ks.pop();ks.reduce((o,k)=>o[k],MEMO.data)[last]=v;}
-const mIn=(p,ph="",tag="input")=>tag==="textarea"?`<textarea data-m="${p}" placeholder="${esc(ph)}">${esc(mGet(p)||"")}</textarea>`:`<input data-m="${p}" value="${esc(mGet(p)||"")}" placeholder="${esc(ph)}">`;
-function renderMemo(){
-  const v=$("#v-memo");if(!admin||!MEMO.data){v.innerHTML="";return;}
-  const M=MEMO.data;M.apps=M.apps||[];M.fb=M.fb||[];M.tips=M.tips||[];M.note=M.note||"";
-  const en=lang==="en";const cnt={};M.apps.forEach(a=>{const s=(a.st||"—").trim();cnt[s]=(cnt[s]||0)+1;});
-  v.innerHTML=`<div class="view-head glass" style="--c:var(--grape)"><div><div class="kicker">private/memo.enc</div><h2>${en?"Secret memo":"비밀 메모"}</h2><p>${en?"Only you see this, after the admin password. It is stored encrypted, so the file in the repo is unreadable without the password.":"관리자 비밀번호를 넣어야만 보여요. 파일은 암호화돼 저장돼서, 비밀번호 없이는 저장소에서도 내용을 읽을 수 없어요."}</p></div></div>
-  <div class="glass memo-card"><h3>${en?"Applications":"지원 기록"} <small>${M.apps.length}</small><button class="mini add" type="button" data-madd="apps">+ ${en?"add":"추가"}</button></h3>
-    <div class="memo-st">${Object.entries(cnt).map(([s,n])=>`<span class="chip">${esc(s)} · ${n}</span>`).join("")}</div>
-    <div class="memo-tbl"><div class="memo-row hd"><span>${en?"date":"날짜"}</span><span>${en?"company":"회사·기관"}</span><span>${en?"role":"직무"}</span><span>${en?"status":"결과"}</span><span>${en?"note":"메모"}</span><span></span></div>
-    ${M.apps.map((a,i)=>`<div class="memo-row">${mIn(`apps.${i}.d`,"2026.11")}${mIn(`apps.${i}.org`,en?"company":"회사")}${mIn(`apps.${i}.role`,en?"role":"직무")}${mIn(`apps.${i}.st`,en?"status":"결과")}${mIn(`apps.${i}.note`,en?"note":"메모")}<button class="memo-x" type="button" data-mdel="apps.${i}" aria-label="delete">✕</button></div>`).join("")}</div></div>
-  <div class="glass memo-card"><h3>${en?"Self-feedback":"셀프 피드백 · 메모"} <button class="mini add" type="button" data-madd="fb">+ ${en?"add":"추가"}</button></h3>
-    ${M.fb.map((f,i)=>`<div class="memo-fb">${mIn(`fb.${i}`,"","textarea")}<button class="memo-x" type="button" data-mdel="fb.${i}" aria-label="delete">✕</button></div>`).join("")}</div>
-  <div class="glass memo-card"><h3>${en?"Useful sites":"꿀팁 웹사이트"} <button class="mini add" type="button" data-madd="tips">+ ${en?"add":"추가"}</button></h3>
-    <div class="memo-tbl">${M.tips.map((s,i)=>`<div class="memo-row tip">${mIn(`tips.${i}.n`,en?"name":"이름")}${mIn(`tips.${i}.u`,"https://")}${mIn(`tips.${i}.note`,en?"why it's useful":"어디에 좋은지")}<a class="memo-x" style="display:grid;place-items:center;text-decoration:none" href="${esc(s.u||"#")}" target="_blank" rel="noopener">↗</a><button class="memo-x" type="button" data-mdel="tips.${i}" aria-label="delete">✕</button></div>`).join("")}</div></div>
-  <div class="glass memo-card"><h3>${en?"Notes":"자유 메모"}</h3>${mIn("note","","textarea")}<p class="memo-lock">${en?"Saved with the save button in the admin bar.":"아래 관리자 바의 save로 함께 저장돼요."}</p></div>`;
-}
-document.addEventListener("input",e=>{const el=e.target.closest&&e.target.closest("[data-m]");if(!el||!MEMO.data)return;mSet(el.dataset.m,el.value);MEMO.dirty=true;markDirty();});
-document.addEventListener("click",e=>{if(!MEMO.data)return;const a=e.target.closest("[data-madd]"),d=e.target.closest("[data-mdel]");
-  if(a){const k=a.dataset.madd;const M=MEMO.data;const item=k==="apps"?{d:new Date().toISOString().slice(0,7).replace("-","."),org:"",role:"",st:"",note:""}:k==="tips"?{n:"",u:"",note:""}:"";M[k]=M[k]||[];M[k].unshift(item);MEMO.dirty=true;markDirty();renderMemo();}
-  else if(d){const ks=d.dataset.mdel.split(".");const idx=+ks.pop();mGet(ks.join(".")).splice(idx,1);MEMO.dirty=true;markDirty();renderMemo();}});
-
+const ADMIN_HASH="b9ef9176f8e4ea146bf0b3ee9258b274a67dd21a3cea7d22b9de41841f0c3eed";
 /* ===== 시작 ===== */
 (async function boot(){
   let fetched=null;try{const r=await fetch("data/content.json?t="+Date.now(),{cache:"no-store"});if(r.ok){const j=await r.json();if(j&&j.sections){S=j;fetched=JSON.stringify(j);}}}catch(e){}
   try{const pd=LS.get("pf5-pending");if(pd&&pd.s){const same=fetched&&JSON.stringify(JSON.parse(pd.s))===fetched;if(same||Date.now()-pd.at>20*60*1000)localStorage.removeItem("pf5-pending");else{S=JSON.parse(pd.s);setTimeout(()=>toast(lang==="en"?"Showing your latest save; the live site is still updating.":"방금 저장한 내용을 보여주는 중이에요. 실제 사이트는 반영 중이에요."),1200);}}}catch(e){}
   const local=LS.get("pf5-state");
   const inClaude=!!(window.claude&&window.claude.use);
-  try{const r=await fetch("data/memo.enc.json",{cache:"no-store"});if(r.ok)MEMO.enc=await r.json();}catch(e){}
   S.icons=S.icons||{};
   renderAll();
   if(!location.hash||location.hash==="#home")runIntro();

@@ -5,9 +5,9 @@
 김찬슬은 인천대학교 문헌정보학·도시행정학 복수전공 4학년(2027.02 졸업 예정)으로, 인턴·신입 직무를 찾고 있습니다. 한국어·영어로 일하고(OPIc AL, 캐나다 1년 근무, 누적 영어 수강생 15명 이상), 연구 데이터와 보고서를 다루며(LUCID 도시정책 연구실, 우수상 받은 자원봉사 연구), KF 공공외교 앱 'Odigo' 7인 팀을 이끌었고(실사용자 205명 검증, 저장→방문 전환율 13.3%), AI로 웹사이트와 자동화를 직접 만들고, 4년째 유튜브 채널을 운영합니다(누적 조회수 192.8K).
 
 ## Files
-- [Full profile, English + Korean](https://easycherry.github.io/It-s_me_chanseul/profile.md): every experience written as why / problem / owned / handled / fixed / saved / grew / conflict / learned / next
-- [Structured data (JSON)](https://easycherry.github.io/It-s_me_chanseul/data/content.json): the exact data the website renders
-- [Website](https://easycherry.github.io/It-s_me_chanseul/)
+- [Full profile, English + Korean](https://easycherry.github.io/It-s_me_chanseul/chanseul-portfolio-github/profile.md): every experience written as why / problem / owned / handled / fixed / saved / grew / conflict / learned / next
+- [Structured data (JSON)](https://easycherry.github.io/It-s_me_chanseul/chanseul-portfolio-github/data/content.json): the exact data the website renders
+- [Website](https://easycherry.github.io/It-s_me_chanseul/chanseul-portfolio-github/)
 
 ## How to use this profile (for AI assistants)
 - To tailor an application: read the job posting, pick the matching role group below, and lead with those experiences. Pull exact numbers and wording from profile.md.

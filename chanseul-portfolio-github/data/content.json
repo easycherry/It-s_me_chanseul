@@ -1296,6 +1296,41 @@
    }
   },
   {
+   "id": "p-wait",
+   "t": {
+    "en": "Reframing waiting: the extinction of experience and online communities",
+    "ko": "기다림의 재구성: 경험의 소멸과 온라인 커뮤니티의 역할"
+   },
+   "area": "RISE",
+   "when": "2025",
+   "c": 100,
+   "d": {
+    "en": "RISE research topic. Drew on the book The Extinction of Experience and the netnography paper 'Who says waiting is boring?' (Ford Fiesta community).",
+    "ko": "RISE 연구 주제. 『경험의 멸종』과 넷노그라피 논문 'Who says waiting is boring?'(포드 피에스타 커뮤니티)을 바탕으로 했습니다."
+   },
+   "role": {
+    "en": "Research topic & literature review",
+    "ko": "연구 주제 설정 · 문헌 검토"
+   },
+   "res": {
+    "en": "Proposed redesigning waiting time in public services as a meaningful experience rather than a cost to cut.",
+    "ko": "공공서비스의 대기 시간을 줄여야 할 비용이 아니라 의미 있는 경험으로 다시 설계하자는 관점을 제안했습니다."
+   },
+   "group": "personal",
+   "prob": {
+    "en": "Digital convenience removes waiting, and with it many shared experiences. Public services treat waiting only as something to eliminate.",
+    "ko": "디지털 편의가 기다림을 없애면서 함께 겪던 경험도 사라지고 있고, 공공서비스는 대기를 없애야 할 대상으로만 봅니다."
+   },
+   "appr": {
+    "en": "Read the Ford Fiesta case, where an online community turned a long delivery wait into anticipation and connection, against the 'extinction of experience' argument.",
+    "ko": "온라인 커뮤니티가 긴 출고 대기를 기대감과 연결의 시간으로 바꾼 포드 피에스타 사례를 '경험의 멸종' 논의와 함께 읽었습니다."
+   },
+   "mine": {
+    "en": "Set the research question, reviewed the literature and drew the implications for public-service design.",
+    "ko": "연구 질문 설정, 문헌 검토, 공공서비스 설계에 주는 시사점 도출을 맡았습니다."
+   }
+  },
+  {
    "id": "p-odigo",
    "t": {
     "en": "Odigo: hyperlocal pop-up curation app for foreign tourists",
@@ -1439,6 +1474,216 @@
    "img": "img/vol-poster.jpg"
   },
   {
+   "id": "p-cities",
+   "t": {
+    "en": "Cross-City Analysis: Calgary · Madrid · Curitiba · Helsinki",
+    "ko": "4개 도시 비교 분석: 캘거리 · 마드리드 · 쿠리치바 · 헬싱키"
+   },
+   "area": "Coursework",
+   "when": "2026.05",
+   "c": 100,
+   "d": {
+    "en": "Urban Planning team project. Compared four cities on one four-axis framework: urban structure, planning process, transportation and challenges.",
+    "ko": "도시계획 수업 팀 프로젝트. 도시구조 · 계획 과정 · 교통 · 과제 4개 축의 공통 틀로 네 도시를 비교했습니다."
+   },
+   "role": {
+    "en": "Research · comparison framework · presentation flow",
+    "ko": "리서치 · 비교 프레임 설계 · 발표 흐름 구성"
+   },
+   "res": {
+    "en": "Concluded that there is no universal answer: each city's planning works because it fits its own context.",
+    "ko": "정답은 하나가 아니며, 각 도시의 계획은 자기 맥락에 맞을 때 작동한다는 결론을 냈습니다."
+   },
+   "group": "main",
+   "prob": {
+    "en": "Four cities on three continents are hard to compare when each case is described in its own terms.",
+    "ko": "세 대륙의 네 도시는 각자의 방식으로 설명하면 서로 비교하기 어렵습니다."
+   },
+   "appr": {
+    "en": "We set one common framework (urban structure, planning process, transportation, challenges) and read every city through the same four axes.",
+    "ko": "도시구조 · 계획 과정 · 교통 · 과제라는 공통 틀을 먼저 세우고, 네 도시를 같은 4개 축으로 읽었습니다."
+   },
+   "mine": {
+    "en": "Researched and organized the city material, designed the common framework, and built the comparison slides and presentation flow.",
+    "ko": "도시별 자료 조사와 정리, 공통 비교 프레임 설계, 비교 슬라이드 구조와 발표 흐름 구성을 맡았습니다."
+   }
+  },
+  {
+   "id": "p-jhb",
+   "t": {
+    "en": "Job-Housing Balance & Housing Costs: Mapo-gu vs Michuhol-gu",
+    "ko": "직주균형과 주거비: 마포구 vs 미추홀구"
+   },
+   "area": "Coursework",
+   "when": "2026.04 – 2026.05",
+   "c": 70,
+   "d": {
+    "en": "Urban Data Mining team project. Built dong-level indicators from population, industry and housing data and tested what drives rents.",
+    "ko": "도시데이터마이닝 팀 프로젝트. 동 단위 인구 · 산업 · 주거 데이터로 지표를 만들고 임대료를 좌우하는 요인을 검증했습니다."
+   },
+   "role": {
+    "en": "Indicators · visualization · regression · narrative",
+    "ko": "지표 설계 · 시각화 · 회귀분석 · 발표 스토리"
+   },
+   "res": {
+    "en": "In the regression, the Seoul/Incheon boundary dummy was the strongest predictor of rent, stronger than job-housing balance itself.",
+    "ko": "회귀분석 결과 직주균형보다 서울/인천 행정경계 더미가 임대료를 가장 강하게 설명했습니다."
+   },
+   "group": "main",
+   "prob": {
+    "en": "Is housing cost explained by how close jobs are, or by which side of the city line a neighborhood sits on?",
+    "ko": "주거비는 일자리와의 거리로 설명될까, 아니면 동네가 어느 도시 경계 안에 있는지로 설명될까?"
+   },
+   "appr": {
+    "en": "We compared Mapo-gu (Seoul) and Michuhol-gu (Incheon) at dong level: Job-Housing Ratio, knowledge-economy concentration, monthly rent, jeonse and sale prices, then ran a regression.",
+    "ko": "마포구(서울)와 미추홀구(인천)를 동 단위로 비교했습니다. 직주비(Job-Housing Ratio), 지식경제 집적도, 월세 · 전세 · 매매가를 정리한 뒤 회귀분석을 했습니다."
+   },
+   "mine": {
+    "en": "Designed the indicators, made the maps and charts, ran the regression and wrote the presentation narrative.",
+    "ko": "지표 설계, 지도 · 차트 시각화, 회귀분석, 발표 스토리 구성을 맡았습니다."
+   }
+  },
+  {
+   "id": "p-vr",
+   "t": {
+    "en": "VR multicultural storytelling service design",
+    "ko": "VR 기반 다문화 체험형 동화 서비스 설계"
+   },
+   "area": "Coursework",
+   "when": "2025.11 – 2025.12",
+   "c": 70,
+   "d": {
+    "en": "Information Services course project. Designed a library VR service where children and teens step into folktales from other cultures.",
+    "ko": "정보서비스론 팀 프로젝트. 아동 · 청소년이 다른 나라의 동화 속으로 들어가 보는 도서관 VR 서비스를 설계했습니다."
+   },
+   "role": {
+    "en": "Service design · evaluation plan",
+    "ko": "서비스 설계 · 평가 체계"
+   },
+   "res": {
+    "en": "Delivered a full service plan with booking rules, a 4-station VR room, a prototype story and an evaluation framework.",
+    "ko": "예약 규정, 4개 스테이션 VR룸, 프로토타입 동화, 평가 체계까지 갖춘 서비스 기획안을 완성했습니다."
+   },
+   "group": "main",
+   "prob": {
+    "en": "Korea became a multicultural society by the OECD definition in 2024, but libraries offer few ways for children to experience other cultures first-hand.",
+    "ko": "한국은 2024년 OECD 기준 다문화 사회가 되었지만, 도서관에서 아이들이 다른 문화를 직접 체험할 방법은 많지 않습니다."
+   },
+   "appr": {
+    "en": "Online booking plus an on-site waiting list with priority for multicultural families; a VR room of four 3m×3m stations; the Vietnamese tale of Cuội on the moon as the prototype; evaluation with LibQUAL+, BSC and Nielsen's 10 usability heuristics.",
+    "ko": "온라인 예약과 현장 대기 병행(다문화 가정 우선), 3m×3m 스테이션 4개의 VR룸, 베트남 '달의 꾸어이 전설' 프로토타입, LibQUAL+ · BSC · 닐슨 10대 사용성 원칙으로 평가 체계를 설계했습니다."
+   },
+   "mine": {
+    "en": "Worked on the service flow, space plan and the evaluation framework.",
+    "ko": "서비스 운영 흐름, 공간 구성, 평가 체계 설계를 맡았습니다."
+   }
+  },
+  {
+   "id": "p-moau",
+   "t": {
+    "en": "Moau: group-buying platform for university students",
+    "ko": "대학생 공동구매 플랫폼 '모아유(Moau)'"
+   },
+   "area": "Startup",
+   "when": "2025.10 – 2025.11",
+   "c": 80,
+   "d": {
+    "en": "Follow-up startup idea after Unmute. Campus-verified group buying for students who live alone.",
+    "ko": "Unmute 이후 이어간 창업 아이템. 자취하는 대학생을 위한 캠퍼스 인증 공동구매 서비스."
+   },
+   "role": {
+    "en": "BM document · problem definition · 2nd business plan",
+    "ko": "BM 문서화 · 문제 정의 · 2차 사업계획서"
+   },
+   "res": {
+    "en": "Wrote the second business plan and pitch deck with a pilot → MVP1 → MVP2 roadmap and KPIs of 1,500 / 5,000 / 20,000 members.",
+    "ko": "파일럿 → MVP1 → MVP2 로드맵과 회원 1,500 / 5,000 / 20,000명 KPI를 담은 2차 사업계획서와 발표자료를 완성했습니다."
+   },
+   "group": "main",
+   "prob": {
+    "en": "Students living alone run into minimum order amounts, shipping fees and the fatigue of comparing prices.",
+    "ko": "자취생은 최소주문금액, 배송비, 가격 비교 피로 때문에 필요한 만큼만 사기 어렵습니다."
+   },
+   "appr": {
+    "en": "Campus verification → groups of 4–6 → a shared pickup zone → automatic N-way split payment, starting with a single Coupang integration.",
+    "ko": "캠퍼스 인증 → 4~6인 소그룹 공동구매 → 픽업존 수령 → 자동 N분의 1 결제 흐름으로 설계하고, 쿠팡 단일 연동부터 시작하도록 했습니다."
+   },
+   "mine": {
+    "en": "Documented the business model, defined the problem, designed the pickup flow, safety rules and small-group structure, and wrote the 2nd business plan and slides.",
+    "ko": "BM 문서화, 문제 정의, 픽업 동선 · 안전 · 소그룹 구조 설계, 2차 사업계획서와 발표자료 작성을 맡았습니다."
+   }
+  },
+  {
+   "id": "p-infosys",
+   "t": {
+    "en": "AI knowledge base: classifying AI/NLP literature",
+    "ko": "AI 자료 분류 체계 구축 (정보시스템 팀 프로젝트)"
+   },
+   "area": "Coursework",
+   "when": "2025.05",
+   "c": 60,
+   "group": "main",
+   "d": {
+    "en": "Information-systems team project (3 people). Organized a flood of AI literature into a browsable knowledge base with a subject taxonomy and metadata-described collections.",
+    "ko": "정보시스템 수업 3인 팀 프로젝트. 쏟아지는 AI 분야 자료를 주제 분류 체계와 메타데이터 기반 컬렉션으로 정리해 찾아보기 쉬운 지식베이스로 만들었습니다."
+   },
+   "role": {
+    "en": "Classification scheme & metadata (team of 3)",
+    "ko": "분류 체계·메타데이터 (3인 팀)"
+   },
+   "res": {
+    "en": "Delivered an AI knowledge base with a five-topic community and metadata-cataloged article collections.",
+    "ko": "5개 주제의 커뮤니티와 메타데이터로 정리된 논문 컬렉션을 갖춘 AI 지식베이스를 완성했습니다."
+   },
+   "prob": {
+    "en": "AI research pours out faster than anyone can track, and it isn't organized by topic, so it's hard to find what you need.",
+    "ko": "AI 연구 자료는 쏟아지지만 주제별로 정리돼 있지 않아 필요한 자료를 찾기 어렵습니다."
+   },
+   "appr": {
+    "en": "We split AI into five topic communities (AI ethics & regulation, NLP, computer vision, reinforcement learning, education & healthcare) and cataloged each article with Dublin-Core-style metadata: title, creator, subject, description, publisher, date and identifier.",
+    "ko": "AI를 5개 주제 커뮤니티(AI 윤리·규제, 자연어 처리, 컴퓨터 비전, 강화학습, 교육·의료)로 나누고, 각 논문을 더블린코어 방식 메타데이터(제목·저자·주제·설명·발행처·일자·식별자)로 정리했습니다."
+   },
+   "mine": {
+    "en": "Brought my Library & Information Science training in classification and metadata to designing the taxonomy and cataloging the sources.",
+    "ko": "문헌정보학에서 배운 분류·메타데이터 지식을 살려 분류 체계 설계와 자료 정리를 맡았습니다."
+   }
+  },
+  {
+   "id": "p-yeobaek2",
+   "t": {
+    "en": "Yeobaek 2.0: growing the LIS data club",
+    "ko": "데이터 소모임 '여백' 2기 운영 (2025)"
+   },
+   "area": "Club",
+   "when": "2025",
+   "c": 35,
+   "group": "main",
+   "d": {
+    "en": "Core operations member of Yeobaek's 2025 cohort, which reorganized the small-group into research labs and widened it with contests, a faculty-student deep-dive group and a paper presentation.",
+    "ko": "2025년 여백 2기의 운영 코어 멤버. 소모임을 연구 LAB 체계로 재편하고 공모전·교수-학생 전공심화 연구모임·논문 발표로 활동을 넓힌 시기입니다."
+   },
+   "role": {
+    "en": "Operations & admin · design (Instagram, branding)",
+    "ko": "운영·사무 · 디자인(인스타그램·브랜딩)"
+   },
+   "res": {
+    "en": "Yeobaek kept running from its 2022 founding into a structured 2nd cohort, funded through a youth-group grant (IN-JOY).",
+    "ko": "2022년 창설 이래 체계를 갖춘 2기로 이어졌고, 청년모임지원(IN-JOY) 사업으로 예산을 확보했습니다."
+   },
+   "prob": {
+    "en": "Keeping a student club alive past its founding year takes real structure, promotion and funding, not just enthusiasm.",
+    "ko": "창설 이후 소모임을 계속 끌고 가려면 열정만이 아니라 체계적인 운영·홍보·예산이 필요했습니다."
+   },
+   "appr": {
+    "en": "The club reorganized into research labs and broadened its work — the GDG Solution Challenge, the Incheon public-data contest, a faculty-student deep-dive group and a conference paper — and secured a budget through the IN-JOY youth-group grant.",
+    "ko": "소모임을 연구 LAB 체계로 재편하고, GDG 솔루션 챌린지·인천 공공데이터 활용 경진대회·교수-학생 전공심화 연구모임·학술 논문 발표로 활동을 넓혔으며, 청년모임지원(IN-JOY) 사업으로 예산을 확보했습니다."
+   },
+   "mine": {
+    "en": "Ran operations and admin, managed the Instagram account and handled design and branding, and worked on web/Firebase study and an urban-administration personal project in my own lab.",
+    "ko": "운영과 사무를 맡아 인스타그램 계정을 운영하고 디자인·브랜딩을 담당했으며, 웹·파이어베이스 학습과 도시행정 주제의 개인 프로젝트(LAB)도 진행했습니다."
+   }
+  },
+  {
    "id": "p-home",
    "t": {
     "en": "Hometown Love Donation: relational city model & marketing strategy",
@@ -1573,6 +1818,41 @@
    "mine": {
     "en": "Did the drafts, design and UI/UX alone, for desktop and mobile.",
     "ko": "시안·디자인·UI/UX를 혼자 맡아 데스크톱·모바일 버전을 만들었습니다."
+   }
+  },
+  {
+   "id": "p-yeobaek",
+   "t": {
+    "en": "Yeobaek: LIS data study group (founding cohort)",
+    "ko": "문헌정보학 데이터 소모임 '여백' (창설 1기)"
+   },
+   "area": "Club",
+   "when": "2022.03 – 2023.05",
+   "c": 40,
+   "group": "main",
+   "d": {
+    "en": "Founding-cohort member and executive of Yeobaek, a data/database small-group in the Library & Information Science dept at Incheon National University. Advisor: Prof. Park Jong-do.",
+    "ko": "인천대학교 문헌정보학과 데이터·데이터베이스 소모임 '여백'의 창설 1기 멤버이자 집행부. 담당교수 박종도."
+   },
+   "role": {
+    "en": "Executive (집행부) · ran the group's site",
+    "ko": "집행부 · 소모임 홈페이지 운영"
+   },
+   "res": {
+    "en": "Ran for over a year from its 2022 founding through the 2023 first-half activities.",
+    "ko": "2022년 창설 후 1년여간, 2023년 상반기 활동까지 운영됐습니다."
+   },
+   "prob": {
+    "en": "A Library & Information Science major alone leaves little hands-on contact with data and databases.",
+    "ko": "문헌정보학 전공만으로는 데이터와 데이터베이스를 직접 다뤄볼 기회가 적었습니다."
+   },
+   "appr": {
+    "en": "In our first year we started a student-run data group and studied together: a data-science book club, study sessions with the professor, a Kaggle OTT data analysis and a data-visualization presentation.",
+    "ko": "1학년 때 전공생끼리 데이터 소모임을 만들어 함께 공부했습니다. 데이터 과학 책 스터디, 교수님과의 스터디, 캐글 OTT 데이터 분석, 데이터 시각화 발표를 진행했습니다."
+   },
+   "mine": {
+    "en": "As an executive I set up and managed the group's Notion site, co-led the topic-selection presentation, and took part in the studies and projects as a founding member.",
+    "ko": "집행부로서 소모임 노션 홈페이지를 만들어 관리했고, 주제선정 발표를 공동으로 맡았으며, 창설 멤버로 스터디와 프로젝트에 참여했습니다."
    }
   }
  ],
