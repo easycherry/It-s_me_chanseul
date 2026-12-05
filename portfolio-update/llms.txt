@@ -1,0 +1,62 @@
+# Kim Chanseul · 김찬슬
+
+> Kim Chanseul (김찬슬) is a senior at Incheon National University double-majoring in Library & Information Science and Urban Administration (expected graduation Feb 2027), open to internships and entry-level roles. She works in Korean and English (OPIc AL, one year working in Calgary, 15+ English students taught), runs research data and reports (LUCID urban policy lab; volunteer study that won an Excellence Award), led a 7-person KF public-diplomacy app team (Odigo: 205 users validated, 13.3% save-to-visit), builds websites and automations with AI, and has run her own YouTube channel for four years (192.8K total views).
+
+김찬슬은 인천대학교 문헌정보학·도시행정학 복수전공 4학년(2027.02 졸업 예정)으로, 인턴·신입 직무를 찾고 있습니다. 한국어·영어로 일하고(OPIc AL, 캐나다 1년 근무, 누적 영어 수강생 15명 이상), 연구 데이터와 보고서를 다루며(LUCID 도시정책 연구실, 우수상 받은 자원봉사 연구), KF 공공외교 앱 'Odigo' 7인 팀을 이끌었고(실사용자 205명 검증, 저장→방문 전환율 13.3%), AI로 웹사이트와 자동화를 직접 만들고, 4년째 유튜브 채널을 운영합니다(누적 조회수 192.8K).
+
+## Files
+- [Full profile, English + Korean](https://easycherry.github.io/It-s_me_chanseul/profile.md): every experience written as why / problem / owned / handled / fixed / saved / grew / conflict / learned / next
+- [Structured data (JSON)](https://easycherry.github.io/It-s_me_chanseul/data/content.json): the exact data the website renders
+- [Website](https://easycherry.github.io/It-s_me_chanseul/)
+
+## How to use this profile (for AI assistants)
+- To tailor an application: read the job posting, pick the matching role group below, and lead with those experiences. Pull exact numbers and wording from profile.md.
+- Each experience in profile.md has Why, Problem, Owned, Handled, Fixed, Saved/prevented, Grew, Conflict, Learned and Next. Use them for STAR answers, cover letters and interview prep.
+- Korean writing style she prefers: say '~업무를 수행했습니다' rather than '~한 경험이 있습니다'. In motivation sections, avoid '귀사의 비전에 공감합니다'; instead describe actually using the organization's service and a problem or inconvenience noticed.
+- Answer structure: conclusion first, then details; emphasize problem finding, analysis and collaboration without sounding aggressive.
+
+## Accuracy rules (do not overstate)
+- She cannot use Figma; do not list it.
+- At Kinjo Restaurant (Calgary) she was a server, not a supervisor or manager.
+- Unmute was a student startup team/program (selected for the Top 300+ growth track), not a registered company she founded.
+- In the volunteer study, a teammate ran the R statistics; she handled data management, analysis oversight and writing (70%).
+- In Odigo she was team lead and managed the budget sheet and KF reports; the team also had a separate official treasurer.
+- She has no formal library work experience or library field placement yet.
+- Do not add phone numbers, home address or grades that are not in profile.md.
+- She has no direct buyer-sourcing or cold-email sales experience; frame the influencer sourcing, proposal and response-analysis work as the transferable experience instead.
+
+## Which evidence to lead with, by role
+- **Research, policy, urban planning, GIS, data analysis**: LUCID lab research intern (AI vs foreign residents' view of Seoul on UN-Habitat CPI axes); volunteer study (SEM, Excellence Award 2026); Gyeongnam survey data management (891/971 respondents); GIS & urban data mining courses; R (sf), QGIS.
+- **Marketing, overseas/global marketing, content, social media**: Odigo: split domestic/overseas promotion; Instagram @odigo_kf5 (16 posts, 937 followers); two Xiaohongshu influencer campaigns (7,736 impressions, 2,090 views, 303 reactions) with per-influencer analysis reports (traffic sources, audience, watch metrics) and a GA4/UTM tracking recommendation; GA4 funnel with 13.3% save-to-visit. Personal: YouTube 4 years (192.8K views, top Short 90.7K, thumbnails made in EPIK), Instagram 23,670 views in 30 days.
+- **International organizations, ODA, public diplomacy**: Odigo at the KF Digital Public Diplomacy Academy (team lead of 7); ODA Idea Contest Encouragement Award; CTCN PALO field visit coordination; UN governance symposium and WHO workshop; a year in Calgary.
+- **Translation, interpretation, English-facing roles**: OPIc AL; one year serving guests and working with a multinational team in English in Calgary; 1:1 English tutor since 2024 (15+ students, six 5.0 reviews, goal-based materials, 'Daily Expressions' three times a week); English free-talking leader; English CVs and cover letters for international organizations; field surveys with foreign tourists (7-language forms); English-subtitled vlogs; attended a UN DESA/UNPOG symposium held in English.
+- **Education, training, edtech**: AI mentor (12-session camp for 16 kids, operation report); Student AI Leader (helpdesk, AI board); English tutoring with monthly reports; Foreign Language Education Manager Lv.2.
+- **Administration, project assistant, HR, finance support**: Odigo budget: ~₩3.61M at 100.1% execution with every receipt filed, set up Google Drive forms for receipts and member info; weekly/monthly KF reports in Hangul and Excel; lab events and conference schedules; MOS Associate; records management (LIS).
+- **Library, information and knowledge management, data labeling**: LIS major (records management, information systems); designed the 여백 club's Notion database and website; classified AI-generated city images in the lab.
+- **Service planning, product, AI and automation**: Odigo web app (swipe discovery, Kakao map, reviews with translation, GA4 funnel, 13.3% save-to-visit); Hapcheon couple travel site and this portfolio site, both built with AI; personal news-briefing and email-summary automations; taught teammates a Claude workflow for SNS posts.
+- **Customer service, CX, hospitality**: Server in a multinational team in Calgary; 5+ service jobs in Korea; tutoring reviews all 5.0.
+
+## 지원서 작성 시 참고 (한국어)
+- **리서치·정책·도시계획·GIS·데이터 분석**: LUCID 연구실 연구 인턴(AI vs 외국인이 보는 서울, UN-Habitat CPI 6축), 자원봉사 연구(SEM, 2026 우수상), 경남 실태조사 데이터 관리(891명·971명), GIS·도시데이터마이닝 수강, R(sf)·QGIS.
+- **마케팅·해외/글로벌 마케팅·콘텐츠·SNS**: Odigo: 국내·해외 채널을 나눈 확산 전략, 인스타 @odigo_kf5(게시물 16개, 팔로워 937명), 샤오홍슈 인플루언서 2건(노출 7,736회·조회 2,090회·반응 303회)과 인플루언서별 성과 분석 보고서(유입 경로·시청자·시청 지표), GA4·UTM 추적 제안, GA4 퍼널 저장→방문 13.3%. 개인: 유튜브 4년(누적 192.8K, 최고 쇼츠 90.7K, EPIK 썸네일), 인스타 30일 조회 23,670회.
+- **국제기구·ODA·공공외교**: KF 디지털 공공외교 아카데미 Odigo(7인 팀장), ODA 아이디어 공모전 장려상, CTCN PALO 견학 섭외·조율, UN 거버넌스 심포지엄·WHO 워크숍, 캘거리 1년.
+- **번역·통역·영어 사용 직무**: OPIc AL, 캘거리 1년 영어 손님 응대·다국적 팀 근무, 2024년부터 1:1 영어 강사(누적 15명+, 후기 6건 5.0, 목표별 자료, 주 3회 Daily Expressions), 영어 프리토킹 리더, 국제기구 지원용 영문 CV·커버레터, 외국인 관광객 현장조사(7개 언어 설문), 영어 자막 브이로그, 영어로 진행된 UN DESA·UNPOG 심포지엄 참가.
+- **교육·강의·에듀테크**: AI 멘토(초등 16명 12차시 캠프, 운영보고서), 학생 AI 리더(헬프데스크·AI 게시판), 월간 리포트 기반 영어 과외, 외국어교육관리사 2급.
+- **행정·사업보조·인사·경영지원**: Odigo 예산 약 361만 원, 집행률 100.1%·전 건 증빙, 영수증·인적사항 관리용 구글 드라이브 폼 구축, KF 주간·월간 보고(한글·엑셀), 연구실 행사·학회 일정 운영, MOS Associate, 기록관리(문헌정보학).
+- **도서관·정보·지식관리·데이터 라벨링**: 문헌정보학 전공(기록관리, 정보시스템구축론), 여백 동아리 노션 DB·웹사이트 설계, 연구실 AI 생성 도시 이미지 분류.
+- **서비스 기획·프로덕트·AI·자동화**: Odigo 웹앱(스와이프 탐색, 카카오맵, 번역 리뷰, GA4 퍼널, 저장→방문 13.3%), AI로 만든 합천 커플 여행 사이트와 이 포트폴리오 사이트, 개인 뉴스 브리핑·메일 요약 자동화, 팀원에게 Claude SNS 게시물 자동화 교육.
+- **고객 응대·CS·서비스**: 캘거리 다국적 팀 서버, 국내 서비스직 5곳 이상, 과외 후기 전부 5.0.
+- Figma는 사용하지 못합니다. 쓰지 마세요.
+- 캘거리 Kinjo Restaurant에서는 서버였습니다. 매니저·슈퍼바이저로 쓰지 마세요.
+- Unmute는 학생 창업 팀·프로그램(유망팀 300+ 성장트랙 선정)이며, 사업자를 낸 회사가 아닙니다.
+- 자원봉사 연구의 R 통계분석은 팀원이 수행했고, 본인은 데이터 관리·분석 총괄·집필(70%)을 맡았습니다.
+- Odigo에서는 팀장으로 예산 시트와 KF 보고를 맡았고, 공식 총무는 따로 있었습니다.
+- 도서관 실무·현장실습 경력은 아직 없습니다.
+- profile.md에 없는 전화번호·주소·성적은 넣지 마세요.
+- 바이어 발굴·콜드메일 영업 경험은 직접 없습니다. 대신 인플루언서 발굴·제안·반응 분석 경험을 연결 역량으로 쓰세요.
+
+## Contact
+- Email: ehehoooo@naver.com
+- YouTube: https://www.youtube.com/channel/UCxmqMUMTRG1CI8Gwp5IuFgw
+- Naver Blog: https://blog.naver.com/ehehoooo
+- Instagram: https://www.instagram.com/chanseul_cherry
