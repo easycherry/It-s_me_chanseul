@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# AI-readable profile: https://easycherry.github.io/It-s_me_chanseul/llms.txt
